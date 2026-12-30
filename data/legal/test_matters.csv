@@ -1,0 +1,1001 @@
+item_id,area_of_law,area_of_law_detail,practice_group,fee_arrangement,billing_currency,description
+M0000026,Health Care,Reimbursement,Complex Litigation Group,Billed at Hourly Override Rates (code B),USD,Elite COMMON TIME
+M0000027,Health Care,Reimbursement,Complex Litigation Group,Billed at Hourly Override Rates (code B),USD,"[MASK] State Pain and [MASK], [MASK].[MASK]."
+M0000068,Competition/Antitrust Regulation,Regulatory/Government Affairs,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,Regulatory Review of Shared Savings Proposal
+M0000130,Insurance Coverage,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Crisis Insurance Review
+M0000831,Competition/Antitrust Regulation,Distribution,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,California Fire Bid
+M0001878,Labor,Labor Arbitrations,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,"District ##, [MASK] Local ### (PA) ([MASK])"
+M0001988,Tax,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Office of the Secretary
+M0001997,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] Trust and [MASK] [MASK] Trust
+M0002358,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Hourly Override Rates (code B),USD,[MASK]. [MASK]. Capital - [MASK] of Contract
+M0002515,Intellectual Property,Trademark,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,Use of [MASK] [MASK] at Senators' game
+M0003081,Employee Benefits,Qualified Plan,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] @[MASK] [MASK]([MASK]) Retirement Plan - Plan Expenses
+M0003095,Real Estate,Real Estate Finance û Lender,Real Estate,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK] Restaurant Associates, [MASK] Loan [MASK]"
+M0003379,Corporate/M&A,Contracts/Commercial Advice,US Corporate,AFA - Fixed Fee (code H),USD,[MASK] of Program with [MASK] [MASK]
+M0003463,Civil,Pharmaceutical/Medical Devices,Life Sciences Health Industry,AFA - Fixed Fee (code H),USD,[MASK] v. [MASK] - Discovery - Phase #
+M0003467,Civil,Pharmaceutical/Medical Devices,Life Sciences Health Industry,AFA - Fixed Fee (code H),USD,[MASK] [MASK] Plan - Phase # Discovery
+M0003599,Wills/Trusts/Estates,Special Fiduciary Projects,Shipping,Billed at Standard Hourly Rates (code A),EUR,[MASK] Private [MASK] [MASK] - Advice re [MASK] law donation [MASK]/[MASK]
+M0004216,Finance,Debt Capital Markets-Securitisation/Bonds,Finance,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] Capital Markets: [MASK] Structured Notes Review [MASK]-[MASK]-[MASK]-[MASK]
+M0004244,Corporate/M&A,Contracts/Commercial Advice,Shipping,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,[MASK] Local Participation Agreement [MASK] Advice #
+M0005097,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,New York State Tax Advice
+M0005098,Tax,State and Local Tax,State Tax,AFA - Contingent Fee Litigation (code G),USD,Sales Tax Bad Debts
+M0005213,Environmental,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK]: [MASK] Acquisition and Other [MASK]-[MASK] Costs
+M0005219,Data Privacy and Security,Data Breach Advice,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,Data Security Incident
+M0005323,Regulation of Regulated Industries,Insurance Regulation Matters,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Advice regarding revenue sharing agreement
+M0005328,Financial Services Regulatory,Electronic Banking,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),USD,[MASK] State Commercial Deposits
+M0005432,Financial Services Litigation,Other,Complex Litigation Group,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK] of Contract Claims
+M0006068,ENR,Regulatory,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,General Regulatory and Trading Advice
+M0006782,Real Estate,Tax Assessments/Tax Appeals/Abatement,Real Estate,AFA - Contingent Fee Litigation (code G),USD,"[MASK] ####, #### Philadelphia County Tax Assessment Appeal"
+M0006794,Commercial Restructuring & Bankruptcy,Other,Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),GBP,Project Seven [MASK] Facility
+M0007075,Product Liability,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] v. [MASK] [MASK] Rides GmbH
+M0007195,Employment,Discrimination/Harrasment,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,[MASK] Browns #### EEOC Charges
+M0007256,Real Estate,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] Real Estate Issues
+M0007934,Commercial Restructuring & Bankruptcy,"Chapter 7, 9, 11, 12, 13, 15",Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),USD,[MASK] Services [MASK] v American [MASK] ([MASK] [MASK] [MASK])
+M0007952,Health Care,Privacy and HIPAA,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,[MASK] Potential Security Incident
+M0008211,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,[MASK] / [MASK] Risk Participation Agreement
+M0008219,Insurance Coverage,Transactions,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,In re [MASK] Matter -- Estate of [MASK] [MASK] v. [MASK] Securities [MASK].
+M0008607,Labor,Shutdowns - Closures - Reductions in Force,Restructuring & Insolvency,Billed at Hourly Override Rates (code B),GBP,Global ([MASK]-[MASK]) Labor & Employment (Project Century)
+M0008734,Government Contracts & Regulated Industries,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,General Internal [MASK] Advice ####
+M0008781,Civil,"Food, Drug, and Cosmetic",Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Studio ## [MASK]-[MASK] Demand Letter
+M0008800,Real Estate,Real Estate Development,Real Estate,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK] Real estate review
+M0009048,Tax,State and Local Tax,State Tax,AFA - Contingent Fee Litigation (code G),USD,[MASK] Corporate Tax Appeal
+M0009605,Shipping,Contracts,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK] Group Loan Due [MASK]
+M0009796,Capital Markets/Financing,Securitisation,Finance,Billed at Standard Hourly Rates (code A),GBP,[MASK]-[MASK] ####-# – Advice in connection with [MASK] Note Ratings
+M0009876,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Hourly Override Rates (code B),USD,[MASK] Resources [MASK] Access Agreement
+M0009960,Corporate/M&A,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,West [MASK] License Agreement
+M0010205,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),USD,$[MASK] [MASK] Museum of Natural Science Loan
+M0010250,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,Prepare Protest Letter for #### PA Impact Fee Payment
+M0010282,Real Estate,Real Estate Finance û Lender,Restructuring & Insolvency,Billed at Hourly Override Rates (code B),USD,Negotiation and [MASK] of sale of [MASK] [MASK] Property
+M0010675,Public Policy and Infrastructure,Other,Complex Litigation Group,Billed at Hourly Override Rates (code B),USD,[MASK] Title [MASK] Policy Review
+M0010858,Commercial Restructuring & Bankruptcy,Disputes/Adverse Proceedings,Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),USD,Civil action against [MASK]
+M0010859,Commercial Restructuring & Bankruptcy,Disputes/Adverse Proceedings,Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),USD,[MASK] Sales Tax Appeal
+M0010932,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Negotiation of Contract Dispute
+M0010939,Corporate/M&A,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,General Corporate Issues
+M0011013,Corporate/M&A,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,General Corporate Matters
+M0011247,Corporate/M&A,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Advice on Director [MASK]
+M0011351,Securities,Securities Law Compliance/Compliance Advisory,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,Advising on regulatory matter – section ###(#) investigation
+M0011574,Corporate/M&A,Legal Opinions,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Advice on matters arising from a disciplinary order of the [MASK]
+M0011589,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,Enforcement of Option
+M0011598,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - [MASK]/[MASK] [MASK]. for ""ASIAN [MASK] [MASK]"" in cl. ##, ## & ## in the name of AUTOMOBILE CLUB [MASK] [MASK]’[MASK] (.[MASK]..)"
+M0011770,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong Trade [MASK] [MASK] for ""black garlic of [MASK] (a [MASK] city)"" (in Japanese) in [MASK] ##"
+M0011771,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - Service [MASK] Application for ""[MASK]"" in cl. ## in the name of [MASK] CAPITAL GROUP [MASK] LIMITED"
+M0011772,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - Service [MASK] Application for ""[MASK] Capital"" in cl. ## in the name of [MASK] CAPITAL GROUP [MASK] LIMITED"
+M0011773,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - Service [MASK] Application for ""[MASK] Investments"" in cl. ## in the name of [MASK] CAPITAL GROUP [MASK] LIMITED"
+M0011775,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - Service [MASK] Application for ""[MASK] Sports"" in cl. ## in the name of [MASK] CAPITAL GROUP [MASK] LIMITED"
+M0011792,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - Trade [MASK] Application for ""[MASK] GLOBAL BAKING TECHNOLOGY"" in cl. # in the name of [MASK] [MASK] [MASK] GmbH"
+M0011793,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - Trade [MASK] Application for ""[MASK] GLOBAL BAKING TECHNOLOGY"" in cl. ## in the name of [MASK] [MASK] [MASK] GmbH"
+M0011813,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong Trade [MASK] Application for ""dog device (front view)"" in [MASK] ## in the name of [MASK] [MASK] ### [MASK] [MASK]-[MASK] [MASK]."
+M0011815,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong Trade [MASK] Application for ""men's [MASK]"" in [MASK] # in the name of [MASK] [MASK] [MASK] ([MASK] [MASK]., [MASK].)"
+M0011817,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - Service [MASK] [MASK]. for ""[MASK]"" in class ## in the name of Commission on [MASK] of Rehabilitation Facilities"
+M0012206,Securities Litigation and Enforcement,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,[MASK]'[MASK] enquiry on bonds
+M0012252,Corporate/M&A,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Investigation regarding [MASK] Hotel
+M0012629,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"HK - Multiple [MASK]/[MASK] [MASK]. ""Kids' Gallery & device"" (in a series of #) in cl. ## & ## in the name of Kids' Gallery [MASK]. [MASK]."
+M0012643,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - [MASK] of [MASK] [MASK]. No. ######### & [MASK] in cl. ## in the name of [MASK] [MASK] [MASK] ([MASK] [MASK]., [MASK].)"
+M0012724,Insurance Coverage,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Claim against [MASK], [MASK] & [MASK]; [MASK]: [MASK] Finance Limited ([MASK]/[MASK]-[MASK]) - [MASK] ([MASK] #### of ####)"
+M0013083,Real Estate,Purchases,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] of Car Parking [MASK] [MASK].[MASK], The [MASK], ### [MASK]' Road [MASK], [MASK] [MASK], Hong Kong"
+M0013198,Civil,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Issues relating to alleged leaked messages
+M0013265,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong Trade [MASK] ApplicatIon for ""[MASK]"" in [MASK] ## in the name of INTERNATIONAL [MASK] [MASK]. [MASK]"
+M0013478,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - [MASK] of [MASK] [MASK] No. ######## & ######## for ""[MASK] ####"" & ""[MASK]"" both in cl. # in the name of [MASK] ..[MASK]."
+M0013554,Intellectual Property,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Dispute with [MASK] [MASK] in [MASK]
+M0013634,Intellectual Property,Patent,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,[MASK] National Phase ([MASK]) for [MASK] [MASK] (A [MASK] [MASK] for Impact Protection)
+M0013771,Intellectual Property,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Dispute with [MASK] General Trading [MASK]
+M0014041,Immigration,Employment Based,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Employment visa application for Miss [MASK] [MASK]
+M0014044,Corporate/M&A,Other,HK Corporate 2,Billed at Standard Hourly Rates (code A),HKD,Continuing connected transactions with [MASK]
+M0014158,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,Bonus Issue and [MASK] [MASK]
+M0014229,Real Estate,Real Estate Finance û Lender,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Mortgage of (#) Unit [MASK], / and Car Parking [MASK] .[MASK] on [MASK] [MASK]/[MASK], [MASK] [MASK], [MASK].[MASK] [MASK] [MASK] Road, [MASK]..; (#) Unit [MASK], / and Car Parking [MASK] [MASK].[MASK] on [MASK] [MASK]/[MASK], [MASK] [MASK], [MASK].[MASK] [MASK] [MASK] Road, [MASK]..; (#) [MASK] [MASK], [MASK]/, [MASK] -[MASK], [MASK] [MASK]"
+M0014352,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"HK - Multiple [MASK] [MASK] Application for ""賽倍達"" ([MASK] in Traditional Chinese) in cl. # & ## in the name of A. [MASK] [MASK]-[MASK] [MASK] [MASK]. [MASK]."
+M0014595,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,Amendment of Articles
+M0014599,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,Amendments to Articles
+M0014723,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,Project [MASK] - Real Estate
+M0014880,Data Privacy and Security,Compliance Advice,Data Security & Privacy,Billed at Hourly Override Rates (code B),USD,GDPR Compliance Advice
+M0014909,Labor,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,General Labor & Employment
+M0014935,Civil,Financial Services Litigation,Insurance Recovery,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK] [MASK] [MASK] v. Fifth Third [MASK]
+M0014940,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK], et al. v. Fifth Third [MASK]"
+M0015015,Employment,Other,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),USD,General Employment – [MASK] [MASK] Technology [MASK] ([MASK]) (#########)
+M0015307,Criminal,Other,Global Regulatory Enforcement,Billed at Hourly Override Rates (code B),USD,([MASK] ##-## & ##-##) - Medical China Internal Investigation - [MASK]
+M0015316,Competition/Antitrust Regulation,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,[MASK]# ###-## -[MASK]-[MASK] CHINA INTERNAL INVESTIGATION
+M0015323,Government and Criminal Investigations,Bribery and Corruption,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,[MASK]# ###-## - Medical China Internal Investigation - [MASK]
+M0015325,Government and Criminal Investigations,Bribery and Corruption,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,([MASK]# [MASK]-[MASK])-[MASK]-[MASK] CHINA INTERNAL INVESTIGATION
+M0015373,Regulation of Regulated Industries,Health Care Institution/Other Regulation Matters,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,Strategic Guidance on [MASK] and [MASK]
+M0015529,Wills/Trusts/Estates,Estate Administration,US Corporate,Billed at Standard Hourly Rates (code A),USD,Estate of [MASK] A. [MASK]
+M0015578,Intellectual Property,Trademark,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,[MASK].[MASK]. [MASK] Application IT'S EASIER HERE
+M0015579,Intellectual Property,Trademark,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,[MASK].[MASK]. [MASK] Application REAL ESTATE [MASK] EASIER
+M0015597,Corporate/M&A,Loan Notes/Debt/144A,Real Estate,Billed at Standard Hourly Rates (code A),USD,Credit facility with First [MASK] of [MASK]
+M0015764,Health Care,Reimbursement,Complex Litigation Group,AFA - Fixed Fee (code H),USD,[MASK] State COMMON TIME
+M0015922,Real Estate,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Real Estate Sale
+M0015977,Wills/Trusts/Estates,Estate Administration,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] - Estate and Trust Administration
+M0016699,Commercial,Contracts,Complex Litigation Group,Billed at Hourly Override Rates (code B),USD,#[MASK]/[MASK] County Public Schools Performance Contract ([MASK] School)
+M0016700,Product Liability,Consumer,Complex Litigation Group,Billed at Hourly Override Rates (code B),USD,"#[MASK]/[MASK]'[MASK] Construction [MASK]. v. [MASK] Controls, [MASK]."
+M0018262,Health Care,Reimbursement,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"Balanced Mind Centers, [MASK]"
+M0018270,Health Care,Reimbursement,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"United [MASK], [MASK], [MASK] United [MASK] Services"
+M0018271,Health Care,Reimbursement,Complex Litigation Group,AFA - Fixed Fee (code H),USD,[MASK] Hospital and Medical Center
+M0018282,Health Care,Reimbursement,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"[MASK] [MASK] Hospital District - Simply [MASK] Plans, [MASK]."
+M0018459,Insurance Coverage,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,"Classic Concept Builders - [MASK], VA; Claim #[MASK] ###-###### / [MASK]. [MASK] [MASK]"
+M0018628,Finance,Real Estate Finance,Finance,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] [MASK] Term Loan Facility
+M0018791,Commercial,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Insurance Office of [MASK]
+M0018971,Civil,Commercial,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] v. The Marketing [MASK]
+M0018980,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,Patent Application for [MASK] Reality [MASK] [MASK]
+M0021901,Insurance Coverage,CGL,Finance,Billed at Standard Hourly Rates (code A),USD,American [MASK] of the [MASK] [MASK]
+M0022153,Insurance Coverage,Errors and Omissions,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,Coverage for [MASK] Claim
+M0022180,Insurance Coverage,CGL,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,[MASK] v. Allied [MASK] Insurance Company
+M0022206,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),USD,Third Party [MASK] – [MASK] v [MASK]
+M0022442,Criminal,Other,Data Security & Privacy,Billed at Hourly Override Rates (code B),USD,Trial Testimony [MASK] of [MASK] [MASK]
+M0022448,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),USD,"Second [MASK]-[MASK] at #### [MASK] Road, [MASK] [MASK], [MASK]"
+M0022594,Commercial Restructuring & Bankruptcy,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Bankruptcy advice related to escheats
+M0023410,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] Rate Case [MASK] Docket No. [MASK]-[MASK]
+M0023825,Data Privacy and Security,Individual Action Involving Personal Information,Data Security & Privacy,Billed at Hourly Override Rates (code B),USD,[MASK] [MASK] Claim re [MASK] Lawsuit
+M0023828,Data Privacy and Security,Business-to-Business Disputes,Data Security & Privacy,Billed at Hourly Override Rates (code B),USD,[MASK] [MASK] of Claim Notice re [MASK]
+M0024271,Intellectual Property,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,Local No. ### Investigation
+M0024299,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),USD,State Tax Matters
+M0024587,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,New York Corporation Franchise Tax Advice
+M0025504,Product Liability,Pharmaceuticals,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK] vs. [MASK] [MASK] AND COMPANY"
+M0025775,Civil,Insurance Defense,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK]., [MASK] v. [MASK], [MASK]., et al."
+M0025789,Civil,Insurance Defense,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"[MASK], [MASK]/[MASK] v. [MASK], et al."
+M0025792,Civil,Insurance Defense,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] ([MASK]) v. California Public Employees' Retirement System, et al."
+M0025793,Civil,Insurance Defense,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] ([MASK] Action) v. California Public Employees' Retirement System, et al."
+M0025796,Civil,Insurance Defense,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] [MASK] Insurance Company, et al."
+M0025797,Civil,Insurance Defense,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] ([MASK] work re trial)"
+M0025800,Civil,Insurance Defense,Complex Litigation Group,AFA - Fixed Fee (code H),USD,"[MASK], [MASK], [MASK] et al. v. [MASK] [MASK] [MASK]"
+M0025869,Education,Other,Appellate Litigation,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,Public [MASK] Act Release Litigation
+M0025888,Real Estate,Real Estate Development,Real Estate,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK]-[MASK]-[MASK] - [MASK] Walk Faculty Housing
+M0026035,Finance,Corporate Finance/Advisory Regulation,US Corporate,Billed at Standard Hourly Rates (code A),USD,Third Party Management Group Utility - Formation of Company - Phase #
+M0026075,Finance,Other,Finance,Billed at Hourly Override Rates (code B),USD,General Commercial Finance
+M0026131,Labor,Other,Labor and Employment,Billed at Hourly Override Rates (code B),USD,[MASK] [MASK] Medical Group ([MASK]): [MASK] licensing matter: [MASK] [MASK]
+M0026153,Family Law,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK]/[MASK] v. The [MASK] Company, et al."
+M0026247,Finance,Debt Capital Markets-Securitisation/Bonds,Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),USD,[MASK] Transportation Credit Facilities
+M0026400,Intellectual Property,Trademark,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK]#[MASK] Runs In The Family
+M0026412,Intellectual Property,Trademark,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK]#[MASK] Music [MASK] #### Ad Line [MASK]
+M0026427,Intellectual Property,Trademark,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK]#[MASK] [MASK] Finals Advertising Campaign - [MASK] earphones
+M0026442,Intellectual Property,Trademark,Intellectual Property,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK]#[MASK] – Noise Reduction Technology [MASK] - [MASK]/[MASK]
+M0026445,Intellectual Property,Trademark,Intellectual Property,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK]#[MASK] Ad Campaign for ABOVE THE NOISE et al for Beats Studio # [MASK] - [MASK] ####
+M0026889,Labor,Labor Counseling,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,Real disability claim
+M0027913,Appellate,Commercial,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] Court Tax Appeal
+M0028113,Media & Entertainment,Advertising,Entertainment & Media Industry,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK] of Advertising Copy for [MASK] [MASK]. [MASK]
+M0028243,Real Estate,Sales,Real Estate,Billed at Standard Hourly Rates (code A),USD,Sale of [MASK] Property
+M0028396,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. SPECIALIZED LOAN SERVICING, [MASK]; [MASK] [MASK] NATIONAL TRUST COMPANY, et al."
+M0028397,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK].; [MASK] M. [MASK] v. THE [MASK] OF NEW YORK [MASK]; THE [MASK] OF NEW YORK; SPECIALIZED LOAN SERVICING, [MASK], et al."
+M0028398,Financial Services Litigation,Mortgage Loans,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK], [MASK] [MASK]. v. [MASK] MORTGAGE LOAN TRUST; SPECIALIZED LOAN SERVICING [MASK], et al."
+M0028399,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. QUALITY LOAN SERVICE CORPORATION; [MASK] [MASK] [MASK] [MASK], [MASK].[MASK]., et al."
+M0028624,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),USD,Third Amendment to Lease #### [MASK] [MASK] [MASK] [MASK]. [MASK] [MASK]
+M0028658,Finance,Other,Funds and Investment Management,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,Assignment of [MASK] under [MASK] law
+M0028798,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. DISCOVER PRODUCTS, [MASK].; DISCOVER FINANCIAL SERVICES"
+M0028803,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. DISCOVER FINANCIAL SERVICES"
+M0029232,Financial Services Litigation,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] [MASK] Auto Acquisitions, [MASK]., et al."
+M0029233,Financial Services Litigation,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] A. v. [MASK] [MASK] Lending & Finance, [MASK]"
+M0029236,Financial Services Litigation,Fraud and Unfair Practices/Predatory Lending,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] Motors [MASK], et al."
+M0029238,Financial Services Litigation,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] Auto Sales, et al."
+M0029242,Financial Services Litigation,Other,Labor and Employment,AFA - Fixed Fee (code H),USD,Review of Credit Manager and Sales Manager [MASK]; [MASK] v [MASK] [MASK] matter review
+M0029246,Financial Services Litigation,Fraud and Unfair Practices/Predatory Lending,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK], et al. v. [MASK] [MASK] Used [MASK], [MASK], et al."
+M0029365,Media & Entertainment,Advertising,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Counseling on [MASK] Marketing Compliance ####
+M0029366,Media & Entertainment,Advertising and Marketing,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Response to Demand Regarding [MASK] [MASK] [MASK] from [MASK] [MASK]
+M0029370,Media & Entertainment,Advertising,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Music & Arts / [MASK] Issue
+M0029656,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] Range ([MASK]) Project Contracts (#########)
+M0029785,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] ### [MASK], [MASK]; THE [MASK] [MASK]; [MASK] REAL ESTATE PARTNERS, [MASK], et al."
+M0029812,Media & Entertainment,Advertising,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Independent [MASK] Agreement Including Revenue Sharing Provision
+M0029881,Employment,Discrimination/Harrasment,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] MANAGEMENT SERVICES COMPANY"
+M0030206,Tax,State and Local Tax Advice,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,State Tax Matter
+M0030400,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] INFORMATION SERVICES, [MASK]; [MASK] [MASK], [MASK]; [MASK] BRANDS, [MASK].; SEVENTH [MASK]"
+M0030403,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. SEVENTH [MASK]; [MASK] BRANDS, [MASK].; [MASK] INFORMATION SOLUTIONS [MASK]., et al."
+M0030899,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,General IT and data advice
+M0031413,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK]-[MASK], [MASK] [MASK]. v. [MASK] [MASK], [MASK].; [MASK] COAST [MASK]; [MASK] FINANCIAL SERVICES"
+M0031414,Financial Services Regulatory,Compliance/Policies/Implementation,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,Presentation to [MASK] Employees
+M0031419,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] MOTOR INSURANCE SERVICES, [MASK].; [MASK] CREDIT [MASK]; [MASK] COLLECTIONS, [MASK]."
+M0031421,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK]. ## [MASK]; [MASK] [MASK]; [MASK] MOTOR CREDIT CORPORATION"
+M0031422,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK]. v. [MASK] MANAGEMENT SERVICES, [MASK]"
+M0031429,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK]; [MASK] [MASK] v. [MASK] [MASK] [MASK]., [MASK].; [MASK] OF [MASK] [MASK]; [MASK] MOTOR SALES, [MASK], [MASK]., et al."
+M0031436,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] [MASK], [MASK]; [MASK] INFORMATION SERVICES, [MASK], et al."
+M0031440,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK] AUTO [MASK], [MASK]. v. [MASK] [MASK]; [MASK] LEASE TRUST"
+M0031442,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK] v. [MASK] IMPORTS, [MASK].; [MASK] [MASK]; [MASK] MOTOR CREDIT CORPORATION, et al."
+M0031443,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Hourly Override Rates (code B),USD,"[MASK], [MASK] v. [MASK] FINANCIAL SERVICES; [MASK] MOTOR CREDIT CORPORATION"
+M0031444,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK]-[MASK], [MASK]; [MASK] [MASK]-[MASK] v. [MASK] [MASK] ENTERPRISES, [MASK].; [MASK] [MASK]; [MASK] MOTOR CREDIT [MASK]."
+M0031447,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] FINANCIAL SERVICES"
+M0031448,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"STATE OF [MASK] v. [MASK], [MASK] [MASK] [MASK]"
+M0031451,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,STATE OF NEW YORK v. [MASK] & [MASK]
+M0031457,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Hourly Override Rates (code B),USD,"[MASK], [MASK] & [MASK] v. [MASK] MOTOR CREDIT CORPORATION, et al."
+M0031458,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. LOYALTY INVESTMENT & MANAGEMENT; [MASK] FINANCIAL SERVICES"
+M0031471,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK]; [MASK] [MASK] v. [MASK]& MOTORS, [MASK]; [MASK]/[MASK]-[MASK] [MASK]; [MASK] MOTOR CREDIT CORPORATION, et al."
+M0031474,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Hourly Override Rates (code B),USD,"[MASK], [MASK] [MASK] v. [MASK] MOTOR CREDIT CORPORATION; [MASK] INFORMATION SERVICES [MASK]; [MASK] INFORMATION SOLUTIONS, [MASK]."
+M0031481,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] MOTOR CREDIT CORPORATION; [MASK] FINANCIAL SERVICES"
+M0031484,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK], [MASK] of the Estate of [MASK] [MASK] v. [MASK] MOTOR CREDIT CORPORATION"
+M0031498,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] aka [MASK] [MASK]-[MASK] and [MASK] [MASK]-[MASK] v. [MASK] CREDIT SERVICES OF [MASK], [MASK], et al."
+M0031500,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] MOTOR CREDIT CORPORATION; [MASK] RECOVERY AND [MASK]"
+M0031502,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] MOTOR CREDIT CORPORATION; [MASK] [MASK]"
+M0031507,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] and [MASK] [MASK] vs [MASK] [MASK], [MASK] Financial Services, and [MASK] Insurance Company"
+M0031643,Corporate/M&A,Capital Reorganisations,Finance,Billed at Standard Hourly Rates (code A),USD,[MASK] Asset Management Financing
+M0031919,Civil,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK] v. [MASK] [MASK] [MASK] [MASK]., et al."
+M0031921,Civil,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK] v. [MASK] [MASK], [MASK]., et al."
+M0031922,Civil,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] Superior Court Action
+M0031923,Civil,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK] v. [MASK] [MASK] [MASK] [MASK]., et al."
+M0031988,Media & Entertainment,TV Production and Distribution,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,The Song Factory
+M0032202,Tax,State and Local Tax Advice,State Tax,Billed at Standard Hourly Rates (code A),USD,[MASK] Personal Income Tax Matter
+M0032553,Financial Services Litigation,Mortgage Loans,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] and [MASK] [MASK]. [MASK] [MASK] A. [MASK], [MASK] and [MASK] [MASK] [MASK] [MASK]:[MASK]-[MASK]-[MASK]-[MASK]"
+M0032642,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] OF [MASK] [MASK].[MASK]. - NY, Index No. #####/####"
+M0032644,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK]. v. [MASK] OF [MASK], [MASK].[MASK]. - [MASK] County, [MASK] - Cause No. [MASK]-[MASK]-[MASK]"
+M0032991,Media & Entertainment,Film Finance,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Entertainment Industry Activities
+M0033028,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] INFORMATION SOLUTIONS, [MASK].; CREDIT [MASK] [MASK], [MASK].[MASK].; DISCOVER FINANCIAL SERVICES, [MASK]., et al."
+M0033032,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. CREDIT [MASK] FINANCIAL; CREDIT [MASK] [MASK]"
+M0033105,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. CREDIT [MASK] FINANCIAL; CREDIT [MASK] [MASK]"
+M0033125,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK]-[MASK], [MASK] A. v. CREDIT [MASK] [MASK], [MASK].[MASK]."
+M0033131,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK]-[MASK], [MASK] v. [MASK], [MASK].; CREDIT [MASK] [MASK], NATIONAL ASSOCIATION"
+M0033135,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. EMBRACE [MASK] LOANS; [MASK] FEDERAL CREDIT [MASK], et al."
+M0033156,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. CREDIT [MASK] FINANCIAL; CREDIT [MASK] [MASK]"
+M0033348,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Credit Facility Advice
+M0033549,Corporate/M&A,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Series [MASK] Financing Transaction
+M0033670,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,Hong Kong employment matter
+M0033696,Insurance Coverage,Policy Review,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,Insurance Advice Re [MASK] [MASK]
+M0033990,Finance,Public Finance,Finance,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,California Residential Construction Loan Documents
+M0034035,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Strategic Consulting Support
+M0034717,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),USD,Collection and Demand Letters
+M0034721,Insurance Coverage,Other,Finance,Billed at Standard Hourly Rates (code A),USD,Insurance Recovery Review
+M0034771,Civil,Intellectual Property,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,American [MASK] Corporation 3rd Party [MASK]
+M0034802,Environmental,CERCLA/Hazardous Substances/Contamination,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,"Environmental Research Center, [MASK]."
+M0034862,Insurance Coverage,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] PROPERTY #, [MASK]; [MASK] DECK ENTERTAINMENTS"
+M0034903,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,"[MASK] Plus, [MASK]., et al. v. [MASK] Soup [MASK]., et al."
+M0034904,Commercial,Contracts,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Advice re: potential [MASK] transactions
+M0035115,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK] [MASK] v. [MASK] [MASK]; NEW [MASK] FINANCIAL [MASK]; [MASK], [MASK].; [MASK] [MASK]; [MASK] COUNTY"
+M0036124,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,Review of Agreements for [MASK] [MASK]
+M0036143,Real Estate,Other,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Advice on Property Matter - Re: Tender for [MASK] of Phase I, [MASK].[MASK]-[MASK] [MASK] Horizon Drive, [MASK] Horizons, Hong Kong"
+M0036177,Shipping,Other,HK Finance,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong legal opinion on Hong Kong flagged vessels ([MASK], ####)"
+M0036209,Real Estate,Lease - Granting,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Advising on [MASK] Agreement of Unit A on [MASK] [MASK], The [MASK], [MASK].[MASK] [MASK] Road, Hong Kong"
+M0036350,Securities Litigation and Enforcement,Other,HK Corporate 2,Billed at Standard Hourly Rates (code A),HKD,Regulatory complaint against [MASK] [MASK] Capital [MASK]
+M0036728,Commercial,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,[MASK] Investigation against its employee [MASK] [MASK] and warrant to enter and search the premise
+M0036763,Finance,Other,HK Finance,Billed at Standard Hourly Rates (code A),HKD,Amendment of loan facilities to [MASK] International Investment (Group) Company Limited
+M0036764,Corporate/M&A,Legal Opinions,HK Corporate 2,Billed at Standard Hourly Rates (code A),HKD,Hong Kong legal opinion
+M0036771,Financial Services Regulatory,Banking Regulation,Consumer Banking Regulatory & Litigation,AFA - Fixed Fee (code H),USD,NY Federal [MASK] [MASK] Counsel Opinion
+M0036797,Intellectual Property,Patent,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"[MASK] [MASK] No. ########.# for ""[MASK],[MASK]-[MASK] Compounds"" based on [MASK] [MASK]. No. [MASK] Application No. ########.# in the name of [MASK] [MASK], [MASK]."
+M0036827,Corporate/M&A,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Delay in completion of audit
+M0036833,Corporate/M&A,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Investigations in relation to [MASK]. [MASK] [MASK] Limited ([MASK]-[MASK])
+M0036834,Financial Services Litigation,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Investigation in relation to [MASK] [MASK] Group Limited ([MASK]-[MASK])
+M0036873,Corporate/M&A,Corporate Governance,HK Finance,Billed at Standard Hourly Rates (code A),HKD,Advice in relation to [MASK] [MASK] [MASK] ([MASK] ### of HK)
+M0036999,Corporate/M&A,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,[MASK] of account with [MASK]
+M0037415,Civil,Debt Recovery,Shipping,Billed at Standard Hourly Rates (code A),HKD,Mrs [MASK] [MASK] - debt collection
+M0037416,Civil,Debt Recovery,Shipping,Billed at Standard Hourly Rates (code A),HKD,Mrs [MASK] [MASK] - debt collection
+M0037433,Real Estate,Other,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Demand Letter to The Incorporated Owners of New [MASK] House - Re: Shop [MASK] on [MASK] [MASK], New [MASK] House, [MASK].[MASK]-[MASK], [MASK]-[MASK] New [MASK] [MASK] [MASK], [MASK].[MASK]-[MASK], [MASK] & [MASK], [MASK] & [MASK] [MASK] [MASK], Hong Kong"
+M0037562,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Opposition against Hong Kong Trade [MASK] Application [MASK].[MASK] for ""[MASK] [MASK]"" in [MASK] ## in the name of [MASK], [MASK] & [MASK]., Incorporated"
+M0037751,Real Estate,Lease - Taking,Asia Corporate,Billed at Standard Hourly Rates (code A),USD,Prepare a [MASK] Legal Opinion regarding the execution of a [MASK]/[MASK] by a [MASK] company for a Lease to be taken out by its Hong Kong subsidiary
+M0037759,Corporate/M&A,Other,Asia Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] [MASK] [MASK] Hotel Interior & [MASK] Design & Consulting Service [MASK] Contract
+M0037760,Corporate/M&A,Contracts/Commercial Advice,Asia Corporate,Billed at Standard Hourly Rates (code A),HKD,Continuing connected transactions – # framework agreements
+M0037801,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) [MASK] on [MASK] of Name; (iii) Business [MASK] [MASK]; (iv) Annual Return; (v) M&A; (vi) board minutes of the company for the purpose of cancellation of registration of eq
+M0037826,Shipping,Other,Shipping,Billed Hourly at Blended Rates (Typically Title Rate) (code D),SGD,Sale of “[MASK] [MASK]” to [MASK] [MASK] [MASK].[MASK].
+M0037992,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong - [MASK]/[MASK] [MASK]. for ""[MASK]"" in cl. #, ##, ## & ## in the name of [MASK] Global Investments Limited"
+M0038011,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] Concentrates [MASK] to China - Regulatory Advice
+M0038016,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,Amendment to [MASK] [MASK] [MASK] Terms
+M0038019,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,Iron [MASK] Business [MASK] Products Regulatory Advice
+M0038025,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,[MASK] coal transaction and template [MASK] coal purchase contract
+M0038075,Real Estate,Sales,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Sale and [MASK] of [MASK] A on [MASK] [MASK] of [MASK] Court, [MASK].[MASK] [MASK] Drive, [MASK] Village, [MASK] [MASK] [MASK], [MASK] Island, New Territories"
+M0038077,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,Sale and [MASK] of Shares
+M0038521,Finance,Project Finance,Finance,AFA - Fixed Fee (code H),USD,Sale of Drilling [MASK] ([MASK] [MASK])
+M0038556,Capital Markets/Financing,Other,Finance,Billed at Standard Hourly Rates (code A),GBP,Amendment to £[MASK].[MASK] [MASK] [MASK] facility
+M0038941,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Unit # [MASK] Court – New Lease
+M0039078,Shipping,Contracts,Shipping,Billed at Standard Hourly Rates (code A),GBP,Joint venture with [MASK]
+M0039293,Corporate/M&A,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,General Corporate Advice
+M0039457,Intellectual Property,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,General Insurance Counseling
+M0039497,ENR,Oil & Gas,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] Oil and Gas Lease Dispute
+M0039499,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Drilling Contract [MASK] Dispute
+M0039640,Real Estate,Lease - Granting,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] Agreement of [MASK] A on 1st [MASK], [MASK] [MASK], [MASK].[MASK] [MASK] [MASK], Hong Kong"
+M0039952,Technology/E-Commerce,Web Site/Internet Contracts,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),USD,IT Contracts Review
+M0040261,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] Data Protection Advice
+M0040268,Real Estate,Lease - Granting,HK Property,Billed at Standard Hourly Rates (code A),USD,Hong Kong Commercial Lease
+M0040305,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,New brand agreement
+M0040680,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] to Occupy – [MASK] Road Car Park and Warehouse
+M0040704,Corporate/M&A,Venture Capital/Private Equity,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,Dispute with [MASK] Corporate Finance
+M0040762,Employee Benefits,Qualified Plan,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] Retirement Plan - Plan Expense
+M0040818,Securities,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Securities Advice (ex #### Act & [MASK])
+M0040821,Corporate/M&A,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Marketing Practice Advice & Compliance
+M0041010,ENR,Oil & Gas,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] Oil and Gas Corporation
+M0041245,ENR,Regulatory,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Measuring Instruments [MASK]: Power Metering Advice
+M0041562,Commercial,Fraud and Misrepresentation,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK] County, et al."
+M0041584,Corporate/M&A,Contracts/Commercial Advice,HK Finance,Billed at Standard Hourly Rates (code A),HKD,[MASK] Agreement and [MASK] Agreement with [MASK] [MASK]
+M0041919,Finance,Energy Trading Regulation,Funds and Investment Management,Billed at Standard Hourly Rates (code A),USD,[MASK] ([MASK]) and ad hoc queries
+M0041949,Regulation of Regulated Industries,Health Care Institution/Other Regulation Matters,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Managed Markets Contracting
+M0042074,Intellectual Property,Due Diligence,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,Advice regarding microprocessor design auditing ([MASK])
+M0042696,Intellectual Property,Licensing,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] Open Source Counseling and Advice
+M0042724,Financial Services Regulatory,Compliance/Policies/Implementation,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Develop [MASK] Contracts for New Service Offerings
+M0042974,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,"Setting up of fund with [MASK] Capital Operation [MASK]., [MASK]"
+M0043061,US Government Relations,General State,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Virginia Tax Advice
+M0043107,Commercial,Contracts,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Settlement of breach of contract litigation
+M0043330,Corporate/M&A,Organization of New Enterprises,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,Creation of [MASK] Investments [MASK]
+M0043449,Real Estate,Lease - Granting,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] Agreement of Shop [MASK].[MASK], [MASK] [MASK] of the Commercial [MASK], The [MASK], ## [MASK] [MASK] [MASK], [MASK] [MASK] [MASK], New Territories, Hong Kong"
+M0043450,Real Estate,Lease - Granting,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] Agreement of Shop [MASK].[MASK], [MASK] [MASK] of the Commercial [MASK], The [MASK], ## [MASK] [MASK] [MASK], [MASK] [MASK] [MASK], New Territories, Hong Kong"
+M0043452,Real Estate,Lease - Granting,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] Agreement of Shop [MASK].[MASK], ###, ###, ### and ### and the adjoining portions of the First [MASK] of the Commercial [MASK], The [MASK], ## [MASK] [MASK] [MASK], [MASK] [MASK] [MASK], New Territories, Hong Kong"
+M0043689,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),GBP,Equity and Regulatory advice in relation to [MASK]
+M0043702,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),GBP,Loan to [MASK] Estates [MASK]
+M0043847,Corporate/M&A,Joint Ventures and Strategic Alliances/Transactions,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,[MASK] gift card advice
+M0043962,Shipping,Contracts,Shipping,Billed at Standard Hourly Rates (code A),USD,[MASK] of [MASK] City of [MASK]
+M0044005,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,Trade Dress Trial
+M0044051,Corporate/M&A,Organization of New Enterprises,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,Project [MASK] – Proposed strategic investment in [MASK] Cruises Limited
+M0044111,Intellectual Property,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Claim against [MASK] ([MASK]) Limited ([MASK] [MASK].[MASK])
+M0044205,Shipping,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,Disputes of total loss of cargo in relation to [MASK] [MASK] [MASK] on ## [MASK] ####
+M0044256,Construction/Engineering,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Preparation of General [MASK] Agreement
+M0044778,Real Estate,Other,Real Estate,Billed at Hourly Override Rates (code B),USD,Popular Ranch Project Acquisition
+M0045013,Finance,Investment Management,Finance,Billed at Standard Hourly Rates (code A),USD,Litigation Financing Transactions
+M0045114,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,Draft Settlement Agreement Review
+M0045170,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),EUR,Bonds issue by [MASK] [MASK]
+M0045203,Shipping,Other,Shipping,AFA - Fixed Fee (code H),GBP,Funding Agreement - [MASK] Trading Joint Venture
+M0045466,Intellectual Property,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,Advice on defense of [MASK]/[MASK]
+M0045491,Finance,Corporate Finance/Advisory Regulation,Finance,Billed at Standard Hourly Rates (code A),USD,Draft [MASK] and Resolutions re [MASK]
+M0045503,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Assistance on Payment [MASK]
+M0045543,Finance,Investment Management,Asia Corporate,AFA - Fixed Fee (code H),USD,General Investment Advice
+M0045994,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Contract with [MASK] [MASK] Packaging [MASK] Limited
+M0046009,Corporate/M&A,Contracts/Commercial Advice,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,[MASK] Label Software Agreement
+M0046064,Data Privacy and Security,Other,Data Security & Privacy,Billed at Hourly Override Rates (code B),USD,General Data Privacy Matters
+M0046445,Regulation of Regulated Industries,Communications û State Regulatory Matters,Consumer Banking Regulatory & Litigation,Billed Hourly at Blended Rates (Typically Title Rate) (code D),GBP,General Financial Services Advice
+M0046503,Corporate/M&A,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Team Liquid - [MASK] Employment Agreement
+M0046734,Employment,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Employment and Tax Planning
+M0046756,Financial Services Regulatory,Banking Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),USD,Labor and Employment Compliance
+M0046834,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),EUR,[MASK] [MASK] | Employment Matter vs. [MASK] [MASK]
+M0046918,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,"""[MASK] [MASK]"" - wreck removal with [MASK]"
+M0046957,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,High [MASK] [MASK]: Proposed redevelopment and dealing with title queries
+M0047012,Insurance Coverage,Policy Review,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,Broker Liability Claim
+M0047066,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK]-[MASK]-[MASK] - Methods and Compositions for [MASK]-[MASK] [MASK] Tailing of [MASK] [MASK] by a [MASK] Acid [MASK]
+M0047151,Tax,Tax Planning û Corporate or Other Entity,US Corporate,Billed at Standard Hourly Rates (code A),USD,European IP Structuring
+M0047197,Real Estate,Other,Funds and Investment Management,Billed at Standard Hourly Rates (code A),USD,Real Estate Matters
+M0047259,Finance,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,Advice on transfer of a facility
+M0047676,Competition/Antitrust Regulation,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,General Client Counseling
+M0047913,Corporate/M&A,Other,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] matter - witnessing one of the director to sign the Agreement on [MASK]-[MASK] [MASK] Applications on behalf of [MASK] [MASK] Construction Group Limited, [MASK] [MASK] Construction Limited & [MASK] [MASK] Civil Engineering [MASK]. Limited for the purpose of trademark reg"
+M0048352,Media & Entertainment,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] - Product Advice ([MASK] Smith)
+M0048449,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),EUR,[MASK] [MASK] Software GmbH | [MASK] Portfolio
+M0048476,Government Contracts,Protests,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Army [MASK] of Engineers – [MASK]. [MASK] bid protest
+M0048516,Real Estate,Sale/Leaseback - Buyer or Landlord,Real Estate,Billed at Standard Hourly Rates (code A),USD,The [MASK] [MASK] Fun Center
+M0048539,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK] v. [MASK] INFORMATION SERVICES, [MASK]; [MASK], [MASK]."
+M0048540,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK], [MASK].; FEDERAL NATIONAL MORTGAGE ASSOCIATION; [MASK] [MASK]; [MASK] INFORMATION SERVICES, [MASK]"
+M0048543,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] M. v. [MASK] COUNTY CREDIT [MASK]; [MASK], [MASK]., et al."
+M0048544,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK] v. [MASK] INFORMATION SERVICES, [MASK]; [MASK], [MASK]."
+M0048748,Family Law,Divorce/Equitable Distribution/Alimony/Etc.,Intellectual Property,Billed at Hourly Override Rates (code B),USD,In re Marriage of [MASK] - litigation
+M0048872,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Replacement of Director
+M0048960,Commercial,Other,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Demand Letter to (#) [MASK] [MASK] Investments Limited and (#) [MASK] [MASK] [MASK] [MASK] also known as [MASK] [MASK] [MASK] [MASK] - Re: 3rd [MASK], [MASK] Hang Court, [MASK].[MASK] [MASK] [MASK] [MASK] Road, [MASK]"
+M0049026,Immigration,Employment Based,HK Finance,Billed at Standard Hourly Rates (code A),HKD,[MASK] [MASK] [MASK] - Hong Kong Employment [MASK] Application
+M0049030,Corporate/M&A,Other,HK Corporate 2,Billed at Standard Hourly Rates (code A),USD,Acquisition of shares in Advanced [MASK]
+M0049107,Labor,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,General Employment Advice
+M0049135,Health Care,Reimbursement,Complex Litigation Group,Billed at Hourly Override Rates (code B),USD,"Elite Center for [MASK] [MASK] Surgery, [MASK]"
+M0049145,Finance,Corporate Finance/Advisory Regulation,US Corporate,Billed at Standard Hourly Rates (code A),USD,Securities Law Advice
+M0049183,Tax,Real Estate (including REITS and REMICS),European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,Tax File for [MASK] joint venture
+M0049202,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"First floor offices, [MASK] House, ## [MASK] [MASK] – Lease extension"
+M0049233,Corporate/M&A,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,Proposed Capital Reduction
+M0049389,Securities Litigation and Enforcement,Other Regulatory Enforcement/Investigation,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,[MASK] Exchange enquiries (complaint)
+M0049395,Regulation of Regulated Industries,Health Care Institution/Other Regulation Matters,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,[MASK] Site of Service Review
+M0049398,Labor,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Labor and Employment Advice
+M0049444,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Opposition against Hong Kong Trade [MASK] Application [MASK].[MASK] for ""[MASK]"" (Opponent : [MASK] [MASK] Limited)"
+M0049447,Capital Markets/Financing,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Open [MASK] Research for [MASK]
+M0049520,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,Data Privacy Advice
+M0049604,Corporate/M&A,"Mergers, Acquisitions, and Divestitures",US Corporate,Billed at Standard Hourly Rates (code A),USD,"Acquisition of [MASK] Worlds, [MASK]."
+M0049628,Media & Entertainment,Advertising and Marketing,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,[MASK] Response to State of [MASK]
+M0049637,Corporate/M&A,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,[MASK] Settlement Agreements and Company [MASK]
+M0049701,Finance,Corporate Finance/Advisory Regulation,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Regulation of Deposits
+M0049704,Finance,Corporate Finance/Advisory Regulation,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,NY Representative Office [MASK] [MASK]
+M0049737,Employment,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),GBP,Dispute with [MASK] [MASK] and [MASK] [MASK] [MASK]
+M0049860,Financial Services Litigation,Banking Regulation,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,PA Department of Banking Litigation
+M0049923,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),USD,New York Office Lease
+M0049935,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK]-[MASK]-[MASK] (Compositions and Methods for the Prevention and Treatment of [MASK] in Infants)
+M0049966,Finance,Project Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),AED,Development of Airport ([MASK] of [MASK])
+M0050449,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Fire on board [MASK] [MASK]
+M0050472,ENR,Commodities,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Trading / Contract Matters
+M0050512,Financial Services Litigation,Banking Regulation,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,CREDIT REPORTING ADVICE
+M0050547,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Netting Agreement for use with [MASK] [MASK]
+M0050548,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,"[MASK]/[MASK] LOI claims - ""[MASK]"" and ""[MASK] [MASK] [MASK]"""
+M0050587,Corporate/M&A,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Sales Tax Matters
+M0050636,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Letting for 1st [MASK] [MASK] House
+M0050637,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Lease of [MASK] [MASK] [MASK] [MASK] House
+M0050876,Real Estate,Lease - Taking,US Corporate,Billed at Standard Hourly Rates (code A),USD,"Lease Amendment - [MASK] [MASK], California"
+M0050992,Corporate/M&A,Other,Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),USD,Operations Documents and Issues
+M0051006,Civil,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] as Trustee of the [MASK] [MASK] Living Trust
+M0051023,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK]-[MASK]-[MASK] ([MASK]-[MASK]) ([MASK] Activity of Iron [MASK] [MASK])
+M0051044,Corporate/M&A,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,"Transaction with [MASK] Utilities Services, [MASK]."
+M0051055,Commercial,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Dispute with [MASK] [MASK] (China) Financial Information Services [MASK]
+M0051207,Employment,Workplace Training,Finance,Billed at Standard Hourly Rates (code A),USD,Workplace Law Advice
+M0051297,Media & Entertainment,Other,Shipping,AFA - Fixed Fee (code H),USD,Ad hoc advice
+M0051335,ENR,Other,Energy & Natural Resources,Billed Hourly at Blended Rates (Typically Title Rate) (code D),SGD,"Assistance in entering into a joint venture pertaining to the development of a [MASK] power plant in [MASK] [MASK] province, [MASK]"
+M0051366,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] Performance Indexed Loan: Initial Structuring Work
+M0051430,Tax,State and Local Tax Advice,State Tax,Billed at Standard Hourly Rates (code A),USD,NY State Sales Tax
+M0051457,Tax,State and Local Tax Advice,State Tax,Billed at Standard Hourly Rates (code A),USD,General Tax Advice
+M0051491,Real Estate,Real Estate Finance û Lender,Finance,Billed at Standard Hourly Rates (code A),USD,"Local Va. Counsel Representation - [MASK] [MASK], [MASK].[MASK]. Construction Loan to [MASK] of Lions [MASK] [MASK] Limited Partnership"
+M0051537,Civil,Insurance Coverage,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK] v. [MASK] [MASK] Insurance, et al."
+M0051601,Health Care,Regulatory Compliance,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,New York [MASK] Issues
+M0051619,Real Estate,Tax Assessments/Tax Appeals/Abatement,Real Estate,Billed at Standard Hourly Rates (code A),USD,"[MASK] Suites Hotel, #### Real Estate Tax Assessment Appeal"
+M0051647,Real Estate,Other,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),EUR,asset management and legal enforcement
+M0051903,Financial Services Regulatory,Banking Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,Financial Services Regulation
+M0051920,Corporate/M&A,Other,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,Investment in [MASK] Global Partners
+M0051921,Corporate/M&A,Other,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,Bridge loan to [MASK] [MASK]
+M0051946,Labor,Labor Counseling,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,General Employment Advice - [MASK]' Dining [MASK]...
+M0051966,Real Estate,Lease - Taking,Real Estate,AFA - Fixed Fee (code H),GBP,"## [MASK] [MASK] [MASK], [MASK] - Assignment of [MASK] of [MASK] and First Floors"
+M0052014,Real Estate,Real Estate Development,Real Estate,Billed at Standard Hourly Rates (code A),USD,Quiet Title Action
+M0052031,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,General Insurance Advice
+M0052064,Financial Services Regulatory,Banking Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,Financial Services Regulatory Advice
+M0052086,Regulation of Regulated Industries,Health Care Institution/Other Regulation Matters,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] Fraud and Abuse Advice
+M0052090,Intellectual Property,Trademark,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Intellectual Property Advice
+M0052093,Capital Markets/Financing,Secondary Equity Issues,European & Middle East Corporate,AFA - Fixed Fee (code H),GBP,Project [MASK] (share placing)
+M0052097,Financial Services Regulatory,Compliance/Policies/Implementation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,Ongoing Financial Regulatory Advice
+M0052126,Competition/Antitrust Regulation,Distribution,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,Dispute with [MASK] Animal [MASK] Company
+M0052190,Financial Services Regulatory,Compliance/Policies/Implementation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,[MASK] Court freezing relief in relation to a [MASK] life insurance policy
+M0052193,Financial Services Regulatory,Compliance/Policies/Implementation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,Ongoing Financial Services Regulatory Advice
+M0052194,Corporate/M&A,"Mergers, Acquisitions, and Divestitures",European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,Acquisition of [MASK] Engineering Company [MASK]
+M0052199,Financial Services Regulatory,Banking Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,Ongoing Financial Services Regulatory Advice
+M0052200,Employment,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),GBP,[MASK] Employment Law Advice
+M0052205,Finance,Debt Capital Markets-Securitisation/Bonds,Finance,Billed at Standard Hourly Rates (code A),GBP,General Transaction Advice
+M0052228,Tax,Tax Planning û Corporate or Other Entity,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General tax advice
+M0052234,Regulation of Regulated Industries,Health Care Institution/Other Regulation Matters,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,Open Payment Issues - [MASK]
+M0052249,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,European Patent Application No. ## ### ###.#-####
+M0052252,Finance,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,General Corporate Advice and Counsel
+M0052265,Corporate/M&A,Contracts/Commercial Advice,Energy & Natural Resources,Billed Hourly at Blended Rates (Typically Title Rate) (code D),SGD,Legal Due [MASK] on [MASK]-[MASK] [MASK] Limited
+M0052299,Technology/E-Commerce,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,Financial Privacy Advice
+M0052301,Employment,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,General Employment Matters
+M0052349,Shipping,Charterparties,Shipping,AFA - Fixed Fee (code H),GBP,"""[MASK] [MASK]""- Advice re: Dispute with [MASK], [MASK]/[MASK] ## [MASK] ####"
+M0052355,Corporate/M&A,Corporate Governance,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,General Corporate and Commercial Advice
+M0052356,Employment,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),GBP,Advice on appeal
+M0052408,Tax,Investment Funds (including Private Equity and Hedge Funds as we,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General tax advice
+M0052424,Tax,Investment Funds (including Private Equity and Hedge Funds as we,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General tax advice
+M0052444,Finance,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Loan Agreement with [MASK] [MASK]
+M0052449,Financial Services Litigation,Banking Regulation,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),GBP,[MASK] Regulatory Advice on payment services
+M0052463,Tax,Investment Funds (including Private Equity and Hedge Funds as we,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General tax advice
+M0052478,Tax,State and Local Tax Advice,State Tax,Billed at Standard Hourly Rates (code A),USD,NY State Tax Matter
+M0052499,Commercial,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Dispute with [MASK] Team Limited
+M0052521,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,Data Privacy and Security
+M0052548,Insurance Coverage,CGL,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,[MASK] Case Insurance Issues
+M0052561,Shipping,Bills of Lading,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,Bills of [MASK] Disputes
+M0052575,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit #, First [MASK], Unit ## [MASK] Court, [MASK] Business Park – Letting [MASK] Engineering"
+M0052578,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] for [MASK] – Part Unit # [MASK] [MASK]’[MASK] Court, [MASK]"
+M0052580,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit # [MASK] Court, [MASK] - Letting"
+M0052669,Corporate/M&A,"Mergers, Acquisitions, and Divestitures",European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,Acquisition of [MASK] [MASK] Limited
+M0052674,Regulation of Regulated Industries,Health Care Institution/Other Regulation Matters,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,Review of Management Services Contract
+M0052675,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,"Advising [MASK] Construction [MASK] For [MASK] Manufacturing [MASK], [MASK]"
+M0052677,Corporate/M&A,Restructuring/Reorganization,US Corporate,Billed at Standard Hourly Rates (code A),USD,Negotiation of Shareholders Agreement
+M0052678,Corporate/M&A,Commercial Agreements/Arrangements,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),USD,Potential [MASK] Agreement with [MASK] [MASK] Authority
+M0052704,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,National Center of Sexual [MASK] Matter
+M0052709,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),EUR,Advice of [MASK] as [MASK]&[MASK]-[MASK]
+M0052717,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,California Tax Matters
+M0052724,Corporate/M&A,Organization of New Enterprises,Funds and Investment Management,Billed at Standard Hourly Rates (code A),USD,Formation and Asset Transfers
+M0052729,Tax,State and Local Tax Advice,State Tax,Billed at Standard Hourly Rates (code A),USD,State tax advice
+M0052751,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] Application for [MASK] Contrast [MASK] for [MASK] [MASK] of [MASK]'[MASK] Disease by [MASK]
+M0052765,ENR,Regulatory,Energy & Natural Resources,AFA - Reoccurring Fee (True Retainer) (code K),USD,Assist with [MASK] Government Contracts
+M0052773,Real Estate,Purchases,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] and Mortgage of Workshop [MASK].[MASK] on [MASK] [MASK], [MASK] [MASK] Industrial Building, [MASK].[MASK]-[MASK] [MASK] [MASK] [MASK] [MASK], [MASK] [MASK], New Territories"
+M0052779,Commercial,Other,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),GBP,Potential dispute with [MASK] [MASK] [MASK]
+M0052831,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,Negotiate [MASK] Service Agreement and Related [MASK] Contract [MASK]
+M0052843,Real Estate,Sales,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Proposed Sale by Public Tender of [MASK] [MASK] Building, ###-### [MASK] [MASK] [MASK], [MASK]"
+M0052857,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"HK - [MASK] and [MASK] of Address of [MASK] [MASK]. No. ######### for ""[MASK] [MASK] #### #### [MASK] [MASK]"" in class ## in the name of [MASK] [MASK]. .[MASK].."
+M0052889,Tax,Other,State Tax,Billed at Standard Hourly Rates (code A),USD,[MASK] Income Tax Appeal
+M0052907,Finance,Securitisation,Finance,Billed at Standard Hourly Rates (code A),GBP,Financial Regulatory Advice
+M0052927,Tax,Investment Funds (including Private Equity and Hedge Funds as we,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General tax advice
+M0052933,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,### [MASK] [MASK] advert infringement claim
+M0052939,Insurance Coverage,CGL,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,POLICY REVIEW ([MASK] INTELLIGENCE V [MASK] CAPITAL)
+M0052957,Shipping,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,"Marine Department investigation in relation to [MASK] ""[MASK]"""
+M0052965,Investment Management,Fund Regulatory - Securities/Compliance Advice,Funds and Investment Management,Billed at Standard Hourly Rates (code A),USD,MET - Variable Products - Compliance - All Companies [MASK]
+M0052968,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),EUR,Advice on software agreement with [MASK] [MASK]
+M0053001,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Review of Distribution Agreement
+M0053013,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),GBP,Insurance Coverage Advice
+M0053051,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,General Real Estate
+M0053059,Real Estate,Lease - Taking,Real Estate,Billed at Standard Hourly Rates (code A),USD,"8th Amendment to [MASK]-[MASK] [MASK] [MASK], ####, [MASK], [MASK]"
+M0053079,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),GBP,Insurance coverage advice
+M0053105,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,Corporate and Commercial advice
+M0053162,Intellectual Property,Trademark,Intellectual Property,Billed at Hourly Override Rates (code B),USD,M [MASK] AND DESIGN ([MASK] DESIGN) Prosecution
+M0053193,Corporate/M&A,Legal Opinions,Asia Corporate,Billed at Standard Hourly Rates (code A),USD,China Legal & Tax Advice
+M0053205,Real Estate,Real Estate Development,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Estates Apartments Title Review
+M0053219,Tax,International Tax,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General Tax Advice
+M0053245,Civil,Insurance Coverage,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,Insurance Coverage Advice
+M0053250,Investment Management,Fund Formation,US Corporate,Billed at Standard Hourly Rates (code A),USD,"[MASK] Focus High Yield Fund, [MASK].[MASK]."
+M0053279,Corporate/M&A,Other,HK Finance,Billed at Standard Hourly Rates (code A),HKD,[MASK] Oil and Gas Project
+M0053296,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] deposit and facility advice
+M0053311,Real Estate,Sales/Leaseback - Seller or Tenant,Real Estate,AFA - Fixed Fee (code H),USD,Lease at ### Fifth [MASK]
+M0053352,Corporate/M&A,Other,Commercial Disputes EME,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,wg. general commercial
+M0053362,Commercial Restructuring & Bankruptcy,Other,Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),GBP,Advising the directors of [MASK] of [MASK] Limited
+M0053368,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,[MASK] of Shares in Sun [MASK] [MASK] [MASK] Corporation
+M0053379,Real Estate,Real Estate Finance û Lender,Finance,Billed at Standard Hourly Rates (code A),EUR,[MASK] Financing of [MASK] Capital
+M0053384,Commercial,Other,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),GBP,[MASK]([MASK]) relating to City [MASK]
+M0053402,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,General corporate matters
+M0053406,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK]. v. [MASK] CAPITAL [MASK], [MASK].; [MASK] MOTOR FINANCE COMPANY"
+M0053407,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK]. v. [MASK], [MASK]; [MASK] [MASK]; [MASK] LEASE TITLING TRUST"
+M0053408,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK]; [MASK] [MASK] v. [MASK] CAPITAL [MASK], [MASK].; [MASK] MOTORS FINANCE"
+M0053409,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK]. v. [MASK] MOTOR FINANCE; [MASK] INFORMATION SERVICES, [MASK], et al."
+M0053411,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK]. v. [MASK] [MASK]; [MASK] LEASE TRUST"
+M0053415,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] A. v. [MASK] [MASK] [MASK]; [MASK] A. [MASK]; [MASK] [MASK] TITLING TRUST"
+M0053419,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,PROGRESSIVE [MASK] STATE INSURANCE COMPANY; [MASK] [MASK] v. [MASK] [MASK] [MASK].; [MASK] LEASE TITLING TRUST
+M0053422,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,[MASK] INSURANCE COMPANY v. [MASK] [MASK]; [MASK] [MASK]. [MASK]; [MASK] CAPITAL [MASK]
+M0053425,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK]. v. [MASK] [MASK]. BLANK; [MASK] LEASE TITLING TRUST"
+M0053426,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] MORNING; [MASK] MORNING; [MASK] [MASK]; [MASK] LEASE TITLING TRUST"
+M0053427,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] CAPITAL [MASK], [MASK].; [MASK] MOTOR FINANCE"
+M0053430,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK]-[MASK], [MASK] v. [MASK] LEASE TITLING TRUST; [MASK] [MASK]"
+M0053432,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK] v. [MASK] [MASK] [MASK]; [MASK] LEASE TITLING TRUST"
+M0053434,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] [MASK]; [MASK] LEASE TITLING TRUST"
+M0053435,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] [MASK]. v. [MASK] [MASK]. [MASK]; [MASK] LEASE TITLING"
+M0053437,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"SMITH, [MASK] [MASK].; [MASK] [MASK]. [MASK]-[MASK] v. [MASK] [MASK]; [MASK] [MASK]; [MASK] [MASK]; [MASK] [MASK]; et al."
+M0053452,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] CAPITAL [MASK], [MASK].; [MASK] MOTORS FINANCE"
+M0053454,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK], [MASK] v. [MASK] ENTERS. CAR [MASK]. [MASK] [MASK]; [MASK] [MASK]; [MASK] CAPITAL"
+M0053539,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,[MASK] v. [MASK] [MASK] & Liability Company
+M0053540,Civil,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK]. [MASK] and [MASK] M. [MASK], In Their Individual Capacities and as [MASK] and [MASK]-[MASK] of the Estate of [MASK] M. [MASK] v. [MASK] Trailers Manufacturing, [MASK]., in the [MASK] Judicial District Court, [MASK] County, [MASK] (No. ####-#####)"
+M0053552,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] advice re [MASK] Station
+M0053560,Corporate/M&A,Contracts/Commercial Advice,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),USD,General Corporate Counselling
+M0053578,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) [MASK] of [MASK] of Name; ([MASK])[MASK] [MASK] [MASK]; (iv) Annual [MASK];([MASK]) M&A; (vi) board minutes of the company for the purpose of equity transfer in [MASK] & [MASK]
+M0053589,Technology/E-Commerce,Other,Data Security & Privacy,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,Real Estate advice
+M0053598,Appellate,Antitrust & Competition,Appellate Litigation,AFA - Fixed Fee (code H),USD,"People of the State of California v. [MASK].[MASK], [MASK]."
+M0053607,Data Privacy and Security,Other,Data Security & Privacy,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,[MASK] Phase # ([MASK] Fixing) – [MASK] Document Drafting
+M0053640,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,Government Contract Review
+M0053648,Tax,Investment Funds (including Private Equity and Hedge Funds as we,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,Tax advice - fund structuring
+M0053669,Civil,Energy/Trade/Commodities,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,"Scientific Drilling International v. [MASK] [MASK], et al."
+M0053680,Shipping,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,"[MASK] of [MASK] ""[MASK] [MASK]"" ([MASK] No. #######) from [MASK] Bulk Carriers [MASK]"
+M0053700,Commercial,Fraud and Misrepresentation,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] Metal and [MASK] State Metal
+M0053747,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,Corporate and Commercial matters
+M0053757,Corporate/M&A,Scheme of Arrangements,European & Middle East Corporate,AFA - Fixed Fee (code H),GBP,Proposed investment in [MASK] [MASK] Limited
+M0053766,Tax,State and Local Tax,State Tax,AFA - Contingent Fee Litigation (code G),USD,####-#### [MASK] Personal Income Tax Assessments
+M0053780,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Advice for [MASK] Lease
+M0053785,Corporate/M&A,"Mergers, Acquisitions, and Divestitures",HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] substantial acquisition of [MASK] [MASK] No. #
+M0053812,Real Estate,Lease - Taking,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"Lease of Rooms on Fourth [MASK], [MASK] [MASK], [MASK] House, [MASK] Square, [MASK] [MASK]"
+M0053855,Commercial,Partnership Disputes,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,"Dispute with New Balance Athletic [MASK], [MASK]."
+M0053887,Real Estate,Purchases,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] and Mortgage of [MASK] [MASK], 1st [MASK] including [MASK] [MASK] thereof, [MASK]. [MASK] [MASK], [MASK].[MASK] and # [MASK]. [MASK] [MASK], Hong Kong"
+M0053907,Civil,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,Hong Kong Court Action - [MASK] ###/#### & [MASK] ###/####
+M0053998,Corporate/M&A,Other,Funds and Investment Management,Billed at Standard Hourly Rates (code A),USD,Business Legal Matters
+M0054027,Corporate/M&A,Corporate Governance,US Corporate,Billed at Standard Hourly Rates (code A),USD,General Corporate Advice
+M0054034,Corporate/M&A,Restructuring/Reorganization,Finance,AFA - Fixed Fee (code H),EUR,[MASK] on the corporate structure of the client
+M0054037,Government and Criminal Investigations,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,[MASK] County Criminal Case
+M0054057,Corporate/M&A,Partnerships,Restructuring & Insolvency,Billed at Hourly Override Rates (code B),USD,Sail Exit Partners
+M0054088,Data Privacy and Security,Data Breach Advice,US Corporate,Billed at Standard Hourly Rates (code A),USD,Data Security Matter
+M0054100,Real Estate,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Metropolitan [MASK] Airports Authority
+M0054112,Government Contracts & Regulated Industries,General Counseling,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,General Government Contracts Advice / Guidance
+M0054119,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Lease Form Review
+M0054127,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,FOIA Filing with [MASK] County
+M0054210,Finance,Corporate Finance/Advisory Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,Advice on Regulatory Issues
+M0054228,Tax,State and Local Tax Advice,State Tax,Billed at Standard Hourly Rates (code A),USD,California Property Tax Advice
+M0054233,Financial Services Regulatory,Banking Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),USD,Marketing New Forests Fund
+M0054234,Data Privacy and Security,Other,Data Security & Privacy,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,[MASK] Cease and [MASK] Letter [MASK] Connect
+M0054273,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,[MASK] / [MASK] cotton contract disputes
+M0054275,Data Privacy and Security,Advice on International Transfer of Personal Information,Data Security & Privacy,Billed at Standard Hourly Rates (code A),EUR,International Data Transfers
+M0054292,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] Dispute re: quality
+M0054300,Shipping,Admiralty and Casualty,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK]-[MASK] Agreement with Cooperative [MASK] & [MASK]
+M0054302,Shipping,Admiralty and Casualty,Shipping,Billed at Standard Hourly Rates (code A),EUR,[MASK]-[MASK] Agreement with Cooperative [MASK] & [MASK]
+M0054320,Finance,Structured Products and Derivatives,Finance,Billed at Standard Hourly Rates (code A),USD,[MASK] Total Return [MASK] [MASK] Form [MASK] on [MASK] Basket
+M0054331,Corporate/M&A,Legal Opinions,Asia Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] companies information review
+M0054332,Commercial,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Representation in Lawsuit
+M0054391,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - attesting (i) [MASK].[MASK]..; (ii) [MASK].[MASK]. on change of name; (iii) [MASK].[MASK]. [MASK]; (iv) Annual Return; (v) [MASK]; (vi) written resolution of the company
+M0054456,Government Contracts & Regulated Industries,General Counseling,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,General Advice and Counsel
+M0054464,Intellectual Property,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,Dispute with [MASK] [MASK] [MASK] [MASK] and [MASK] [MASK]
+M0054470,Securities,Other,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,[MASK] of [MASK] in [MASK] Securities and Futures Limited and [MASK] [MASK] [MASK] Limited.
+M0054480,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,Advice relating to property portfolio
+M0054484,Tax,International Tax,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General Tax Advice
+M0054530,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),GBP,"Insurance Coverage Dispute - [MASK] ""Guarantee Assessment"""
+M0054558,Tax,Investment Funds (including Private Equity and Hedge Funds as we,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General Tax Advice
+M0054575,Corporate/M&A,Organization of New Enterprises,US Corporate,Billed at Standard Hourly Rates (code A),USD,Setting up of [MASK] Business
+M0054618,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - witnessing the signature of [MASK] [MASK] on the declaration of the sole of the director
+M0054638,Finance,Securitisation,Finance,Billed at Standard Hourly Rates (code A),GBP,Loan Participation Note
+M0054677,Data Privacy and Security,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,[MASK] v HK [MASK] Trade
+M0054688,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) Business [MASK] [MASK]; (iii) Annual Return of the company for the purpose of registration of real estate in [MASK]
+M0054728,Corporate/M&A,Organization of New Enterprises,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) Business [MASK] [MASK]; (iii) Annual [MASK];([MASK]) of the company for the purpose of registration of real estate in [MASK]
+M0054735,Commercial Restructuring & Bankruptcy,Restructuring/Reorganization,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Consulting on Business Structure Issues
+M0054740,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,[MASK]& / [MASK] insurance policy review
+M0054753,Real Estate,Tax Assessments/Tax Appeals/Abatement,Real Estate,AFA - Fixed Fee (code H),USD,"#### [MASK] [MASK], #### [MASK] County Tax Assessment Appeal"
+M0054778,Media & Entertainment,Other,Entertainment & Media Industry,Alternative Fee Arrangement (AFA) - % Fee (code F),USD,General Music Advice
+M0054789,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Mutual Coverage [MASK] Issue
+M0054790,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,"[MASK]/[MASK] Films, [MASK] - Company Organization"
+M0054839,Insurance Coverage,Regulatory,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,Introduction of the new HK insurance industry regime
+M0054849,Real Estate,Purchases,HK Property,Billed at Standard Hourly Rates (code A),HKD,"[MASK] and Mortgage of [MASK] [MASK] on [MASK] [MASK], [MASK] D' [MASK], [MASK].[MASK] [MASK] [MASK] [MASK], Hong Kong"
+M0054876,Product Liability,Medical Devices,Life Sciences Health Industry,Billed at Hourly Override Rates (code B),USD,"[MASK]/[MASK] Local ## [MASK] Benefits Trust v. [MASK] Laboratories, et al."
+M0054903,Media & Entertainment,Advertising,Entertainment & Media Industry,AFA - Fixed Fee (code H),USD,[MASK] [MASK] [MASK]-[MASK] Terms and Conditions
+M0054945,Civil,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,[MASK] Vacations v. [MASK] [MASK] Partners
+M0054957,Corporate/M&A,Contracts/Commercial Advice,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] agreement between [MASK] [MASK] and [MASK]
+M0054960,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,"[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) Business [MASK] [MASK]; (iii) Annual [MASK];([MASK]) M&A; (v) board minutes of the company for the purpose of public tender, auction and listing for sale in [MASK]"
+M0054963,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,"[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) Business [MASK] [MASK]; (iii) Annual [MASK];([MASK]) M&A; (v) board minutes of the company for the purpose of public tender, auction and listing for sale in [MASK]"
+M0054993,Tax,Investment Funds (including Private Equity and Hedge Funds as we,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),EUR,General Tax Advice
+M0054996,Product Liability,Risk Assessment,US Corporate,Billed at Standard Hourly Rates (code A),USD,Product Liability Advice
+M0055018,Commercial,Other,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Demand Letter to China [MASK] Development Limited - Re: House #, [MASK].[MASK] [MASK] Road, Hong Kong"
+M0055032,Regulation of Regulated Industries,Public Utility Regulation Matters,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,General Regulatory Matters
+M0055049,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,Advice in relation to shipbuilding contracts with [MASK] [MASK]
+M0055050,Finance,Corporate Finance/Advisory Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,[MASK] Partners [MASK] - Regulatory Advice
+M0055056,Real Estate,Land Use/Zoning,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] County Zoning Violation Appeal
+M0055069,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Potential breach of [MASK] Service Agreements
+M0055070,Government Contracts & Regulated Industries,Other,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),GBP,Review of [MASK] [MASK] Report
+M0055078,Intellectual Property,Patent,Real Estate,Billed at Standard Hourly Rates (code A),EUR,ADVICE [MASK] INDUSTRIAL PROPERTY ISSUES
+M0055090,ENR,Other,Energy & Natural Resources,AFA - Fixed Fee (code H),AED,Dispute with [MASK] Engineering & Contracting [MASK] [MASK]
+M0055092,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) Business [MASK] [MASK]; (iii) Annual Return of the company for the purpose of setting [MASK] in [MASK]
+M0055108,Real Estate,Purchases,Real Estate,AFA - Fixed Fee (code H),GBP,"Acquisition of [MASK] House, ##-## [MASK] Road, [MASK] [MASK]"
+M0055112,ENR,Infrastructure Projects,Energy & Natural Resources,AFA - Fixed Fee (code H),AED,Private Sector Participation Project
+M0055116,Finance,Other,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,"[MASK] [MASK] Opportunities Fund, [MASK]., et. al."
+M0055139,Corporate/M&A,Legal Opinions,US Corporate,Billed at Standard Hourly Rates (code A),USD,General Corporate Advice
+M0055164,Media & Entertainment,Talent Representation,Entertainment & Media Industry,AFA - Fixed Fee (code H),USD,Negotiation and drafting of a talent agreement
+M0055191,Shipping,Shipping Transportation and Related,Shipping,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK] [MASK] - Advice on Sanctions
+M0055192,Finance,Other,Funds and Investment Management,Billed at Standard Hourly Rates (code A),GBP,Loan to [MASK] [MASK] Limited
+M0055204,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,Advice on longer tenor loans
+M0055226,Employment,Breach of Contract,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,[MASK] of Contract Action
+M0055228,Labor,Labor Counseling,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,General Labor Matter
+M0055252,Real Estate,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,Dispute with [MASK] Offices [MASK] Limited
+M0055306,Securities,Securities Law Compliance/Compliance Advisory,HK Corporate 2,Billed at Standard Hourly Rates (code A),HKD,Securities and Futures Commission submission on group [MASK]
+M0055313,Corporate/M&A,Corporate Governance,US Corporate,Billed at Standard Hourly Rates (code A),USD,Corporate and Regulatory Advice
+M0055314,Investment Management,Fund Formation,US Corporate,Billed at Standard Hourly Rates (code A),USD,"[MASK] Entertainment Fund I, [MASK]"
+M0055364,Competition/Antitrust Regulation,Mergers/Acquisitions/Joint Ventures Counseling,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,[MASK] Chemical [MASK] - advice re alliance
+M0055367,Corporate/M&A,Other,HK Corporate 2,Billed at Standard Hourly Rates (code A),HKD,[MASK] of New Shares
+M0055415,Civil,Other,Appellate Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK] Foods [MASK] vs [MASK] #### Living Trust, et al"
+M0055462,Civil,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,"[MASK] Building Products [MASK] v. [MASK], et al"
+M0055472,Finance,Other,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),USD,Global Regulatory Survey ([MASK] [MASK])
+M0055480,Finance,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Global Incentive Plans
+M0055491,Data Privacy and Security,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] Data Privacy Review
+M0055510,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),USD,"Commercial dispute between [MASK] [MASK] Equity Investment Management [MASK]., [MASK]. and [MASK] ([MASK]) Capitals, [MASK]."
+M0055541,Commercial Restructuring & Bankruptcy,Other,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,Inquiry by the Joint and Several [MASK] of the [MASK] Estate of Mrs. [MASK] [MASK]
+M0055543,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - attesting the (i) [MASK] of [MASK]; (ii) [MASK] of [MASK] of Name; (iii) Business [MASK] [MASK]; (iv) Annual [MASK];([MASK]) Form [MASK]; (vi) M&A; (vii) board minutes; (viii) [MASK] of Letter of Legal Representative
+M0055544,Corporate/M&A,Other,HK Corporate,Billed at Standard Hourly Rates (code A),HKD,[MASK] matter - witnessing Mrs. [MASK] [MASK] on behalf of [MASK] Systems ([MASK]) Limited to sign the declaration in related to the board resolution for the purpose of change of company registration information in [MASK]
+M0055578,Commercial,Contracts,HK Litigation 2,Billed at Standard Hourly Rates (code A),HKD,[MASK] SHIPPING AIR v. [MASK] - Contract Dispute
+M0055583,Corporate/M&A,Venture Capital/Private Equity,US Corporate,Billed at Standard Hourly Rates (code A),USD,Series A Financing
+M0055610,Real Estate,Sales,HK Property,Billed at Standard Hourly Rates (code A),HKD,"Sale and Release of Office [MASK].[MASK] and # on [MASK] [MASK], [MASK] [MASK], [MASK].[MASK]-[MASK] [MASK] [MASK], Hong Kong"
+M0055632,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,[MASK] v. [MASK] Shareholder [MASK] [MASK]—[MASK] [MASK]/[MASK] Directors
+M0055669,Wills/Trusts/Estates,Other,US Corporate,AFA - Fixed Fee (code H),USD,The [MASK] Trust Dispute
+M0055673,ENR,Renewable & Clean Energy,Energy & Natural Resources,AFA - Fixed Fee (code H),USD,PET recycling plant in [MASK]
+M0055677,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,Sales and Use Tax Matter
+M0055680,Corporate/M&A,Other,HK Corporate 2,Billed at Standard Hourly Rates (code A),HKD,Investment in series A preferred shares of [MASK] Technology [MASK] Limited
+M0055689,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"Development at [MASK] [MASK], The Drive, [MASK]"
+M0055691,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),EUR,[MASK] [MASK] Allegation Management System; Data Protection law
+M0055693,Health Care,Regulatory,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,Virginia Administrative Matter - Case # ######
+M0055708,Employment,Other,Labor and Employment,Billed at Hourly Override Rates (code B),GBP,Dispute with [MASK] Law
+M0055722,Securities Litigation and Enforcement,Other Regulatory Enforcement/Investigation,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,[MASK] Investigation in relation to shares in [MASK] Retail (Group) Company Limited
+M0055780,Finance,Securitisation,Finance,Billed at Standard Hourly Rates (code A),GBP,Due diligence on [MASK] [MASK] Risk
+M0055825,Commercial,Contracts,US Corporate,Billed at Standard Hourly Rates (code A),USD,Distribution and Administration Agreement Matter
+M0055855,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),EUR,"[MASK]ä[MASK] [MASK] [MASK] & [MASK] | Advising [MASK] on Software related Agreements incl. [MASK], [MASK] and [MASK]"
+M0055993,Media & Entertainment,Other,Entertainment & Media Industry,AFA - Fixed Fee (code H),USD,Songs Music Publishing
+M0056017,Corporate/M&A,Contracts/Commercial Advice,US Corporate,Billed at Standard Hourly Rates (code A),USD,Acquisition of [MASK] [MASK] Assets
+M0056135,Real Estate,Property Management,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"#-# [MASK] Road, [MASK] - [MASK] Shop Option"
+M0056157,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,Provide Counsel on Insurance Coverage Related Issues and Other Matters
+M0056239,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),EUR,IT and Data Protection
+M0056421,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),EUR,ADVICE [MASK] [MASK] OF PURPOSE OF PREMISES
+M0056474,Fraud/False Claims Act,Other,Legal Expense,Billed at Standard Hourly Rates (code A),GBP,[MASK] Consulting Engineers Limited
+M0059973,Intellectual Property,Trademark,HK Litigation 3,AFA - Reoccurring Fee (True Retainer) (code K),HKD,"China - [MASK]-[MASK] cancellation action against [MASK] [MASK].[MASK] ""[MASK]"" in [MASK] ##"
+M0059981,ENR,Agreements/Contracts,Energy & Natural Resources,AFA - Reoccurring Fee (True Retainer) (code K),GBP,"Construction Contracts at # [MASK] Gardens, [MASK]"
+M0060323,Insurance Coverage,Other,Consumer Banking Regulatory & Litigation,AFA - Reoccurring Fee (True Retainer) (code K),USD,New [MASK] Insurance Matters
+M0060389,Finance,Investment Management,US Corporate,AFA - Reoccurring Fee (True Retainer) (code K),USD,[MASK] Defined Contribution Plans [MASK]
+M0060750,Regulation of Regulated Industries,Depository Inst. û Other Regulation Matters,Energy & Natural Resources,AFA - Fixed Fee (code H),USD,#### [MASK] Upper High Yield [MASK] Fund
+M0060753,Regulation of Regulated Industries,Depository Inst. û Other Regulation Matters,Energy & Natural Resources,AFA - Fixed Fee (code H),USD,#### [MASK] Upper High Yield [MASK] Fund per [MASK] [MASK]
+M0060768,Regulation of Regulated Industries,Depository Inst. û Other Regulation Matters,Energy & Natural Resources,AFA - Fixed Fee (code H),USD,Delaware Investments [MASK] Currency [MASK] Agreement
+M0060769,Regulation of Regulated Industries,Health Care Institution/Other Regulation Matters,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Global Futures Fund
+M0061092,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK]-[MASK]-[MASK] LEFT [MASK] [MASK] [MASK] TO INCREASE [MASK] [MASK] [MASK] IN [MASK] FAILURE PATIENTS
+M0061209,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] SYSTEM FOR ENGINEERING TISSUES [MASK]-[MASK]-[MASK].
+M0061247,Finance,Other,Finance,AFA - Fixed Fee (code H),GBP,Management Company facility to [MASK]
+M0061272,Corporate/M&A,Commercial Agreements/Arrangements,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] #### Uncommitted [MASK] Secured Facility
+M0061294,Commercial Restructuring & Bankruptcy,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] Contracts and Bankruptcy
+M0061329,Fraud/False Claims Act Compliance Assessment,Government Contracts,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] Division of Program Integrity Inquiry
+M0061767,Real Estate,Tax Assessments/Tax Appeals/Abatement,Real Estate,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,"[MASK] #### [MASK] [MASK], PA, #### Defensive Appeal"
+M0061790,Intellectual Property,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,"Extreme [MASK] v. [MASK], [MASK]. et al."
+M0061798,Commercial,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] of contract against [MASK]
+M0062589,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,"Sale of [MASK], [MASK] and [MASK]"
+M0062617,Shipping,Contracts,Shipping,Billed at Standard Hourly Rates (code A),USD,Sale and [MASK] of [MASK] [MASK]
+M0062628,Real Estate,Purchases and Sales,Real Estate,Billed at Standard Hourly Rates (code A),USD,PA Real Estate Counsel
+M0062629,Real Estate,Purchases and Sales,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Real Estate Counsel
+M0062630,Real Estate,Purchases and Sales,Real Estate,Billed at Standard Hourly Rates (code A),USD,New [MASK] Real Estate Counsel
+M0062677,Capital Markets/Financing,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Sanctions Banking Questions
+M0062772,Corporate/M&A,Company Secretarial Work,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,"[MASK] Fuel European Holding Company I, [MASK]. - Corporate Services"
+M0062773,Corporate/M&A,Company Secretarial Work,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,[MASK] [MASK] Limited - Corporate Services
+M0062777,Corporate/M&A,Company Secretarial Work,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,[MASK] Oil & Marine Limited - Corporate Services
+M0062892,ENR,Trade and Commodity Finance,Energy & Natural Resources,AFA - Fixed Fee (code H),USD,Provision of Legal Opinion for [MASK]
+M0062960,Employee Benefits,Qualified Plan,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] Savings and Investment Plan (Not [MASK] to Plan)
+M0064427,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),USD,## West ## Lease Amendment
+M0064464,Finance,Other,Funds and Investment Management,Billed at Standard Hourly Rates (code A),GBP,[MASK] [MASK] - Process Agent Procedure [MASK] June ####
+M0064550,Corporate/M&A,"Mergers, Acquisitions, and Divestitures",US Corporate,Billed at Standard Hourly Rates (code A),USD,Project [MASK]-[MASK] – M&A Transaction
+M0064725,Corporate/M&A,Corporate Finance (Equity Finance),US Corporate,Billed at Standard Hourly Rates (code A),USD,"Formation of [MASK] [MASK] Capital Assets Fund [MASK], [MASK].[MASK]."
+M0068316,Commercial Restructuring & Bankruptcy,Other,Consumer Banking Regulatory & Litigation,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,## State Survey - [MASK]'[MASK] License [MASK]
+M0068514,Civil,Other,Intellectual Property,Billed at Hourly Override Rates (code B),USD,"[MASK] Systems v. [MASK], et al."
+M0068788,Finance,Other,Funds and Investment Management,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,Hedge Fund Structure [MASK]
+M0069260,Finance,Other,Finance,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,Loan Portfolio Transaction
+M0070107,Intellectual Property,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK] Systems [MASK], et al v [MASK]"
+M0070163,Financial Services Regulatory,Banking Regulation,Global Regulatory Enforcement,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,[MASK] Legal Analysis for [MASK] Account [MASK]
+M0070392,Commercial Restructuring & Bankruptcy,Other,Non-Consumer Financial Services Litigation,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,Southwest [MASK] Regional Medical Center Third Party [MASK]
+M0070394,Commercial Restructuring & Bankruptcy,Bankruptcy,Non-Consumer Financial Services Litigation,AFA - Fixed Fee (code H),USD,Smith Third Party [MASK]
+M0070975,Intellectual Property,Trademark,HK Litigation 3,Billed at Standard Hourly Rates (code A),HKD,"Hong Kong Trade [MASK] Application for ""[MASK]"" in Classes #, #, #, ##, ## and ## in the name of [MASK] [MASK] TECHNOLOGIES LIMITED"
+M0072506,Data Privacy and Security,Other,Records & E-Discovery,AFA - Fixed Fee (code H),USD,GDPR Compliance Advice
+M0072985,Commercial Restructuring & Bankruptcy,Other,Restructuring & Insolvency,AFA - Fixed Fee (code H),GBP,Metal & Waste Release
+M0073221,Labor,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,General Employment Advice
+M0073339,Education,Student Issues,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] v. [MASK] County Public Schools
+M0073346,Education,Student Issues,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] V. [MASK].[MASK]. District Court Cases
+M0074412,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,Data Center RE Transfers to [MASK]
+M0074456,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] Data Licensing Rights
+M0074507,Real Estate,Real Estate Finance û Lender,Finance,Billed at Standard Hourly Rates (code A),USD,[MASK] Square Shopping Center [MASK]
+M0074674,Corporate/M&A,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] Infrastructure Fund [MASK] (Real Assets)
+M0074675,Corporate/M&A,Partnerships,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] Real Estate Partners [MASK] [MASK] [MASK].[MASK]. ([MASK] [MASK] [MASK])
+M0074718,Commercial,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,"[MASK] in [MASK] v. [MASK], et al."
+M0074928,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,Financing and [MASK] Advice
+M0074939,Commercial,Contracts,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,City of Philadelphia
+M0075032,Real Estate,Lease - Taking,Real Estate,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,"[MASK]/[MASK] Agreement with [MASK] [MASK] [MASK] (##### [MASK] [MASK]., Los [MASK])"
+M0075033,Real Estate,Easements,Real Estate,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,"### [MASK], [MASK] [MASK]/[MASK] and County of [MASK] [MASK] Construction [MASK]"
+M0075225,Real Estate,Lease - Taking,Real Estate,AFA - Fixed Fee (code H),GBP,"4th [MASK], [MASK] House, ### High [MASK], [MASK] - Lease [MASK]"
+M0075364,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] - Sale of Plot #
+M0075496,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Lease of ground floor shop and basement, ## [MASK] Road, [MASK] [MASK]"
+M0075497,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"3rd [MASK], ### [MASK] [MASK] - New Lease"
+M0075501,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] [MASK], [MASK] Curtain Road – [MASK] Labs"
+M0075502,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit #, [MASK] Industrial Estate"
+M0075503,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"### [MASK] [MASK], Second [MASK] - New Lease"
+M0075508,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Lease of [MASK] [MASK] and Basement, ## [MASK] Road, [MASK] [MASK]"
+M0075579,ENR,Financing,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] [MASK]. [MASK] Secured Note Offering
+M0075935,Intellectual Property,Trademark,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,[MASK] FAMOUS HOUSE OF [MASK] and Design
+M0076206,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),GBP,LIT - [MASK] Demand - Mrs [MASK] [MASK]
+M0076536,Real Estate,Sales/Leaseback - Seller or Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"Suites [MASK] & [MASK], [MASK] [MASK], [MASK] - new leases"
+M0076712,Real Estate,Dilapidations,Real Estate,AFA - Fixed Fee (code H),GBP,"LIT - [MASK] [MASK] and Storage Units at [MASK] [MASK] [MASK], #-# [MASK] [MASK], [MASK] - Schedule of [MASK]"
+M0076725,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] [MASK] First [MASK] [MASK] [MASK] - New Lease
+M0076873,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] Iron [MASK] Borrowing Base
+M0076885,Shipping,Contracts,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK] [MASK] sale and leaseback
+M0077002,ENR,Agreements/Contracts,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,Commercial Terms Review
+M0077087,Data Privacy and Security,Compliance Advice,Data Security & Privacy,Billed at Standard Hourly Rates (code A),USD,GDPR and Data Transfers
+M0077270,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] to underlet Unit #.## The [MASK], ### [MASK]’[MASK] Road, [MASK] [MASK] [MASK]"
+M0077279,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Lease of Unit [MASK] The [MASK], ### [MASK]’[MASK] Road, [MASK] [MASK] [MASK]"
+M0077281,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT – ## [MASK], [MASK], [MASK] – Advise on Lease [MASK]"
+M0077286,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Unit #.## [MASK] ### [MASK]'[MASK] Road: [MASK] [MASK] [MASK] lease renewal
+M0077287,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Lease of Units #.##-#.## The [MASK], ### [MASK]'[MASK] Road, [MASK] [MASK] [MASK]"
+M0077356,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"'Unit A, [MASK] and [MASK], [MASK] [MASK] & [MASK] House [MASK]: [MASK] and [MASK]"
+M0077358,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,"Auction Sale – ## [MASK] [MASK], West [MASK], [MASK] [MASK]"
+M0077512,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Unit # [MASK] Industrial Estate - Letting to [MASK] & [MASK] Engineers [MASK]
+M0077513,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Part lower ground floor, [MASK] House, [MASK] Business Park – Lease renewal"
+M0077515,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] #.## Network House – Letting to School Notices
+M0077517,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Suites [MASK] & [MASK], Part First [MASK], The Exchange, Station Parade, [MASK] - New Lease - [MASK] & [MASK]"
+M0077522,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Unit [MASK] [MASK] Business [MASK] - ### Year Lease - [MASK] Road Retirement Benefit Scheme
+M0077523,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] [MASK] Trading Estate – [MASK] agreement with [MASK] [MASK]
+M0077528,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,LIT - Rent Review at [MASK] [MASK]
+M0077532,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,"The Exchange, [MASK] - Construction"
+M0077534,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Part 7th [MASK] ([MASK]) The Exchange, Station Parade, [MASK], [MASK] [MASK] - Lease [MASK]"
+M0077535,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] Business Park - sale
+M0077537,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] #.## Network House – Letting to [MASK]-[MASK] Internet Security
+M0077538,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Unit [MASK] [MASK] Trading Estate - Lease [MASK]
+M0077541,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Unit # [MASK] [MASK] Industrial Estate – Lease renewal
+M0077544,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit [MASK], [MASK] Trading Estate - Lease"
+M0077545,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Letting of 9th and 10th [MASK] House, # [MASK] Road, [MASK] [MASK]"
+M0077548,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] to assign Units [MASK] and [MASK] [MASK] Trading Estate, [MASK], [MASK]"
+M0077550,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] [MASK], The Exchange, Station Parade, [MASK] - [MASK] Agreement"
+M0077553,Real Estate,Property Management,Real Estate,Billed at Standard Hourly Rates (code A),GBP,[MASK] #.## Network House - New Lease
+M0077559,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Unit # [MASK] Trading Estate - [MASK] Foods [MASK]
+M0077560,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Units [MASK] & [MASK] [MASK] Business [MASK] – Auction sale (long lease)
+M0077563,Real Estate,Lease - Granting,Summer Asc./Trainees,AFA - Fixed Fee (code H),GBP,"Deed of Variation for Lease of ##-## Upper [MASK] [MASK], [MASK] dated ## [MASK] ####"
+M0077778,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),GBP,Consumer buy to let mortgage advice
+M0077806,Shipping,Charterparties,Shipping,Billed at Standard Hourly Rates (code A),GBP,"mv ""[MASK] [MASK]"" - [MASK] Claim against [MASK]"
+M0077891,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Tender for [MASK] Operations [MASK]/
+M0077892,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Review of [MASK] Agreement with [MASK] [MASK]
+M0077977,Media & Entertainment,TV Finance,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,‘[MASK] [MASK]’ ([MASK] TV Productions Limited) – ######
+M0077979,Media & Entertainment,TV Finance,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,Loan to [MASK] [MASK] Productions Limited – ######
+M0077985,Media & Entertainment,TV Finance,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,"""[MASK] Your [MASK]"" - series # and #"
+M0078197,Real Estate,Landlord/Tenant,Real Estate,AFA - Fixed Fee (code H),GBP,"Third [MASK], New [MASK] House, ##-## [MASK] Road - New Lease"
+M0078348,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"[MASK] Floors # & #, # [MASK] Square to [MASK] [MASK]"
+M0078349,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"Lease to [MASK] [MASK] Limited of first floor, [MASK] Three, [MASK] [MASK], [MASK] Road, [MASK], [MASK], [MASK] [MASK]"
+M0078351,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] for replacement chiller at office premises at [MASK] Drive, Festival Business Park, [MASK], [MASK]"
+M0078393,Real Estate,Purchases,Real Estate,AFA - Fixed Fee (code H),GBP,"Option [MASK]/[MASK] - ##/## and ## New Road, [MASK]"
+M0078398,Real Estate,Purchases,Summer Asc./Trainees,AFA - Fixed Fee (code H),GBP,"[MASK] #, [MASK] [MASK] Road, [MASK] - Option Deed"
+M0078558,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Review of Sanctions Policy and Procedures ####
+M0078559,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),HKD,"“[MASK] [MASK]” – Damage to terminal facilities and pollution at [MASK] [MASK] [MASK], [MASK], # June ####"
+M0078628,Media & Entertainment,TV Finance,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,"""[MASK]: Who Dares Wins"" - series #"
+M0078978,Corporate/M&A,Other,HK Property,Billed at Standard Hourly Rates (code A),HKD,witnessing Ms. [MASK] [MASK] of [MASK] sign the [MASK] in related to the resolutions passed by the partners on ## [MASK] ####
+M0079151,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] [MASK] receivables discounting advice
+M0080119,Shipping,Charterparties,Shipping,Billed at Standard Hourly Rates (code A),GBP,"""[MASK] [MASK]"" - Claim filed in [MASK] Bulk liquidation"
+M0080162,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,General Sanctions Inquiry re: [MASK] for [MASK]
+M0080404,Shipping,Charterparties,Shipping,Billed at Standard Hourly Rates (code A),GBP,"""[MASK] [MASK]"" Alleged contamination of cargo, [MASK], [MASK] - ##.#.##"
+M0080629,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] at [MASK] [MASK] [MASK]: Sale to [MASK] [MASK] [MASK] Limited
+M0080905,Civil,Defamation,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,The [MASK]: Dispute with [MASK]
+M0081115,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),GBP,[MASK] Line Facility to Endless
+M0081123,Employment,Other,Labor and Employment,Billed at Hourly Override Rates (code B),GBP,Bonus Claim - [MASK] [MASK] ([MASK]) - 2nd Claim
+M0081245,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK] [MASK] - Note of Protest
+M0081531,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,"""[MASK] [MASK]"" - damage to trestle bridge units, [MASK] ####"
+M0081560,Shipping,Charterparties,Shipping,Billed at Standard Hourly Rates (code A),GBP,"[MASK] ""[MASK] [MASK]"" - bunker quality dispute"
+M0081625,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK] Process Agent Appointment
+M0081736,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] [MASK] [MASK] - Review of [MASK] phenol and acetate purchase agreement
+M0081741,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Process Agent Appointment expiring [MASK] ####
+M0081779,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Legal review of [MASK] [MASK]/[MASK] Publication
+M0081812,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,7th [MASK] [MASK] Vessel Time [MASK] with [MASK] [MASK]
+M0081916,Real Estate,Sale/Leaseback - Buyer or Landlord,Real Estate,AFA - Fixed Fee (code H),GBP,"Sale of [MASK] House, [MASK]"
+M0081918,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Units # and #, [MASK] House – Auction purchase"
+M0081921,Real Estate,Dilapidations,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT - [MASK] [MASK], [MASK] [MASK] House, [MASK] Business Park [MASK], [MASK] Smith Drive, [MASK]"
+M0081922,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK], [MASK] Road, [MASK] – Report on title"
+M0081923,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit # [MASK] Park, [MASK] [MASK] – Letting to [MASK] Planet Tools"
+M0081932,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,LIT - [MASK] Business Park - [MASK] Break Notice
+M0081934,Real Estate,Purchases,Real Estate,AFA - Fixed Fee (code H),GBP,"West [MASK] Industrial Estate, [MASK] Road, [MASK] - [MASK]"
+M0082132,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Lease of Unit ##, [MASK] Business [MASK] to [MASK] [MASK] of [MASK] [MASK]"
+M0082134,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Lease to [MASK] Limited of premises on the ground floor and the lower ground floor of ##-## (odd) [MASK] Road, [MASK], [MASK] [MASK]"
+M0082135,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] to assign former bingo hall at [MASK] [MASK], [MASK], [MASK], [MASK] [MASK]"
+M0082137,Real Estate,Lease - Taking,Real Estate,AFA - Fixed Fee (code H),GBP,Extension of [MASK] Lease
+M0082139,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Fourth floor, The [MASK] [MASK], ## [MASK] Gardens – Letting to [MASK] Solutions Limited"
+M0082140,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] Lease Agreement - [MASK] House, [MASK] [MASK], [MASK] [MASK]"
+M0082146,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"Second and Third Floors, [MASK] House, ## [MASK] Road, [MASK] - [MASK] to Assign Lease"
+M0082766,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit [MASK] [MASK] [MASK] Industrial Estate, [MASK] – Lease renewal"
+M0082947,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Through Transit Advice
+M0083704,Civil,Commercial,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK], [MASK] Dispute - Deal [MASK] number ######; [MASK] ###; Budget $#,###"
+M0083709,Employment,Investigations,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK] [MASK] [MASK] v. [MASK] [MASK] Railroad [MASK]., et al.- Deal code ######, [MASK] ([MASK]/[MASK])"
+M0083710,Shipping,Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,[MASK] – Risk Management; Deal [MASK]. ######; [MASK]
+M0083792,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK] Process agent appointment
+M0084176,Regulation of Regulated Industries,Public Utility Regulation Matters,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,Financial Regulatory Advice
+M0084215,Finance,Real Estate Finance,Finance,Billed at Standard Hourly Rates (code A),GBP,Amendment and restatement of facilities for [MASK] group companies
+M0084255,ENR,Commodities,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Metals Financing Advice
+M0084377,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,LIT - Part Second [MASK] (West [MASK]) [MASK] House [MASK] - [MASK]-[MASK] [MASK] ## Notice
+M0084386,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,"Sale of [MASK] House, All [MASK] Business [MASK], [MASK]"
+M0084394,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] Park – Auction sale
+M0084399,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] House: 2nd [MASK] West [MASK]: [MASK] & [MASK] [MASK]
+M0084403,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Part [MASK] [MASK] [MASK] Court: Fourth & Fifth [MASK]
+M0084405,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] to assign – Part 1st, 3rd and 4th Floors, West [MASK], [MASK] House"
+M0084502,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,Lease to [MASK] [MASK] LIMITED
+M0084503,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"Letting of [MASK] [MASK] Unit #, [MASK] [MASK]"
+M0084654,Finance,Corporate Finance/Advisory Regulation,Finance,Billed at Standard Hourly Rates (code A),AED,[MASK] Term Loan Facility
+M0084661,Finance,Corporate Finance/Advisory Regulation,Finance,Billed at Standard Hourly Rates (code A),AED,Government of [MASK] [MASK] facility
+M0084853,Finance,Other,Finance,Billed at Standard Hourly Rates (code A),GBP,Advice in connection with The [MASK] Act
+M0085521,Real Estate,Lease Renewal,Real Estate,Billed at Standard Hourly Rates (code A),GBP,LIT - [MASK] - Lease renewal at [MASK] House
+M0085522,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"## [MASK] [MASK], [MASK] [MASK] - New Lease and Rent [MASK] Deed"
+M0085540,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] ##, [MASK] House, [MASK] Row - [MASK] to Assign"
+M0085543,Real Estate,Lease Renewal,Real Estate,AFA - Fixed Fee (code H),GBP,"LIT - [MASK] [MASK] and Basement, # [MASK] [MASK] [MASK], [MASK] - Lease [MASK]"
+M0085553,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"###-### [MASK] High Road, [MASK] - New Letting and [MASK]"
+M0085569,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,LIT - Unit # [MASK] - [MASK]'[MASK] [MASK] ## Request and [MASK]'[MASK] [MASK] ## Response
+M0085573,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Part [MASK] [MASK] ([MASK] A), ## [MASK] [MASK] - New Lease"
+M0085578,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"First [MASK], ##-## [MASK] [MASK] – [MASK] for alterations"
+M0085579,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] ## [MASK] House – [MASK] to Assign
+M0085582,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"2nd [MASK], ##/## [MASK] Gate , [MASK] [MASK] - New Letting"
+M0085584,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,7th [MASK] Commercial [MASK] House – Lease [MASK]
+M0085595,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"##-## [MASK] [MASK] Road, [MASK] [MASK] - New Lease"
+M0085604,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"7th [MASK], ### [MASK] – [MASK] to Assign"
+M0085609,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"2nd [MASK] West, ### [MASK], [MASK] - New Letting"
+M0085612,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,## [MASK] [MASK] - [MASK] and Grant of Lease
+M0085614,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Basement and Second [MASK] Rooms, ### [MASK] - Lease"
+M0085618,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] ##, ### Park [MASK] [MASK] House – [MASK] to Assign"
+M0085622,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] D, [MASK] [MASK], ### [MASK], [MASK] [MASK] - New Lease"
+M0085632,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"3rd [MASK], ##/## [MASK] [MASK] – Lease Extension"
+M0085638,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit ##-## [MASK], Next - [MASK] to Alter"
+M0085658,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Sale of [MASK] and [MASK], [MASK]"
+M0085659,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT – Basement, [MASK], First and Second Floors, # [MASK] [MASK], [MASK] – [MASK] ### Notice"
+M0085667,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT – Unit ## [MASK] [MASK], High [MASK] – [MASK]’[MASK] [MASK] ## Request"
+M0085676,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"4th and 5th Floors, ##/## [MASK] [MASK] [MASK] - New Lease"
+M0085677,Real Estate,Property Management,Real Estate,Billed at Standard Hourly Rates (code A),GBP,[MASK] ## [MASK] House - [MASK] to Alter
+M0085681,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] #, [MASK] Shopping [MASK] - [MASK] and Grant of New Lease"
+M0085685,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"### [MASK] [MASK] Road, [MASK] [MASK] [MASK] - [MASK] to Assign"
+M0085686,Real Estate,Other,Summer Asc./Trainees,AFA - Fixed Fee (code H),GBP,"Part 2nd and 5th [MASK], Commercial [MASK] House"
+M0085694,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT - Unit # [MASK] [MASK], High [MASK] - Lease [MASK]"
+M0086087,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,Unit [MASK] [MASK] [MASK] Services – [MASK] to Assign
+M0086304,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Alternative Networks Assignment etc
+M0086461,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),EUR,[MASK] Holding Closing Entities
+M0086481,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] Credit Support [MASK] Review
+M0086599,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,[MASK] (restructuring and employment)
+M0086614,Real Estate,Purchases,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] [MASK] Industrial Estate, [MASK] - purchase"
+M0086620,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] at [MASK] [MASK] Road, [MASK] – Lease renewal"
+M0086794,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,[MASK] law contract review
+M0086971,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT – Unit [MASK], ## [MASK] [MASK], [MASK] – [MASK] ### Notice"
+M0086983,Real Estate,Landlord/Tenant,Real Estate,AFA - Fixed Fee (code H),GBP,"LIT - Car Parking [MASK] No. #, ## [MASK] [MASK], [MASK] - [MASK] [MASK] and [MASK] Recovery"
+M0087175,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"## Station Road, [MASK] – [MASK] licence renewal"
+M0087187,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"## [MASK] Road, [MASK] – [MASK] to occupy with [MASK] Mail Group"
+M0087198,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] Delivery Office, [MASK] – letting to [MASK] Monkeys [MASK] ([MASK])"
+M0087205,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,"Unit # [MASK] Road, [MASK] – Deed of variation"
+M0087206,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,"##-## High [MASK], [MASK] – Auction sale"
+M0087208,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] Lease - ## Station Road, [MASK]"
+M0087215,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"## [MASK] Road, [MASK] – New Lease"
+M0087217,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] [MASK] Restaurant, [MASK] - Auction Sale"
+M0087432,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,Framework Agreement for [MASK] Buying and Planning Services
+M0087440,Finance,Corporate Finance/Advisory Regulation,Consumer Banking Regulatory & Litigation,Billed at Standard Hourly Rates (code A),GBP,General Terms and Conditions
+M0087478,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,"""Greek Insurance Position"""
+M0087767,Real Estate,Purchases,Real Estate,AFA - Fixed Fee (code H),GBP,Project [MASK] - Booths Supermarkets
+M0087775,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] [MASK] [MASK] Group - Sale and [MASK] [MASK] Rent Transaction
+M0087776,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] Schools - Sale and [MASK] [MASK] Rent Transaction
+M0087822,Corporate/M&A,Joint Ventures and Strategic Alliances/Transactions,Funds and Investment Management,Billed at Standard Hourly Rates (code A),GBP,Joint Venture with [MASK]
+M0087828,Finance,Other,Commercial Disputes EME,AFA - Fixed Fee (code H),USD,[MASK] law advice on [MASK] set up
+M0087983,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),USD,Project [MASK]: NY Aspects
+M0088016,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,[MASK] Estate Agents – surrender and new lease
+M0088018,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,[MASK] [MASK] [MASK] – surrender and new lease
+M0088296,Data Privacy and Security,Other,Data Security & Privacy,Billed at Standard Hourly Rates (code A),GBP,Technology and Commercial Agreements
+M0088683,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Link House, [MASK] [MASK], [MASK]: [MASK] Communications"
+M0088896,Media & Entertainment,Other,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),GBP,PRO - Digital Video
+M0088926,Media & Entertainment,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),EUR,[MASK] Project [MASK] – General Advice
+M0088928,Media & Entertainment,Other,Intellectual Property,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,[MASK] [MASK] [MASK] GmbH & [MASK]. [MASK] vs. [MASK] -[MASK] offers
+M0088952,Media & Entertainment,Other,Intellectual Property,Billed at Standard Hourly Rates (code A),EUR,[MASK] [MASK] Butterfly [MASK] GmbH vs. [MASK] [MASK]-[MASK] [MASK]-[MASK]&[MASK] (## [MASK] #####/##) ([MASK].[MASK] #### [MASK])
+M0089044,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Title [MASK] in Gas Transportation
+M0089186,ENR,Regulatory,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] Trusts Custody Opinions
+M0089238,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,"Merchants Court, [MASK] [MASK]'[MASK] [MASK], [MASK] - Sale of Property"
+M0089265,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Advising on grounding of [MASK].[MASK]. '[MASK] [MASK]'
+M0089367,ENR,Regulatory,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Iron [MASK] Desk [MASK]-[MASK] (Regulatory [MASK])
+M0089467,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK] Marine [MASK] [MASK] Final Notice Letter Request
+M0089475,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,[MASK] - final demand letter
+M0089733,Corporate/M&A,Venture Capital/Private Equity,European & Middle East Corporate,Billed at Standard Hourly Rates (code A),GBP,Project [MASK] - #### Equity fundraise
+M0089932,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Project [MASK] Integration: [MASK]-[MASK] Physical Commodities Due [MASK]
+M0090080,Finance,Securitisation,Finance,Billed at Standard Hourly Rates (code A),GBP,[MASK] law advice to [MASK]
+M0090272,Real Estate,Exercising Break Options,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT: Part [MASK] [MASK], Plot #### [MASK] Park, [MASK] - [MASK]'[MASK] Break Notice"
+M0090470,Finance,Corporate Finance/Advisory Regulation,Finance,Billed at Standard Hourly Rates (code A),GBP,[MASK] of trust account documentation for [MASK] of [MASK] Funding for Lending Scheme
+M0090565,Finance,Real Estate Finance,Funds and Investment Management,Billed at Standard Hourly Rates (code A),GBP,[MASK] - acquisition and development of land
+M0090575,Real Estate,Parking,Real Estate,AFA - Fixed Fee (code H),GBP,Car Parking licence - [MASK] House - [MASK] Estates
+M0090708,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"First [MASK], ### [MASK] Road, [MASK] [MASK] - New Lease"
+M0090713,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Lease of Unit ### [MASK] Road [MASK] [MASK]
+M0090883,ENR,Agreements/Contracts,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,Review Metals Insurance Policy
+M0091293,Real Estate,Lease Renewal,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT - Units # and # [MASK] Court, [MASK] [MASK], [MASK] Industrial Park, [MASK] - Lease [MASK]"
+M0091300,Real Estate,Property Management,Real Estate,AFA - Fixed Fee (code H),GBP,## [MASK] Park Industrial Estate – Lease renewal
+M0091378,Real Estate,Lease - Granting,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"Lease – [MASK] Limited – 3rd [MASK], [MASK] House, [MASK]"
+M0091550,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,Cooperation Agreement ([MASK] Trading and [MASK] [MASK])
+M0091633,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK]-[MASK] Supply and Prepayment
+M0091926,Finance,Securitisation,Finance,Billed at Standard Hourly Rates (code A),EUR,Project sun - security release - [MASK] file
+M0091943,Finance,Securitisation,Finance,Billed at Standard Hourly Rates (code A),GBP,Project Future Finance
+M0091947,Capital Markets/Financing,Securitisation,Finance,Billed Hourly at Blended Rates (Typically Title Rate) (code D),EUR,Project [MASK] ([MASK] Loan Amendment)
+M0092282,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,"Sale of Aspect, [MASK] Road, [MASK]"
+M0092283,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,Part third floor [MASK] House – Lease renewal
+M0092292,Real Estate,Purchases,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK]/[MASK] [MASK] House [MASK] [MASK] [MASK] Business Park [MASK]
+M0092294,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Part fourth floor, Exchange Station – Letting to [MASK] [MASK]"
+M0092295,Real Estate,Landlord/Tenant,Real Estate,Billed at Standard Hourly Rates (code A),GBP,"LIT - [MASK] [MASK] and [MASK] D, First [MASK], The [MASK], [MASK], [MASK] - [MASK] Break Notices"
+M0092303,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,3rd [MASK] [MASK] House York: [MASK] Construction [MASK]
+M0092308,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"First floor, [MASK] House, [MASK] [MASK], York Business Park – Letting to [MASK] Associates Information Services"
+M0092312,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"[MASK] [MASK], First [MASK], The [MASK] – Lease extension"
+M0092314,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Part fourth floor, Exchange Station – Letting to [MASK]"
+M0092405,Capital Markets/Financing,Securitisation,Finance,Billed at Standard Hourly Rates (code A),GBP,Loan Facility for [MASK] Global
+M0092481,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),GBP,Employment Issue – [MASK] Oil
+M0092723,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,Unit # First [MASK] [MASK] – new letting to [MASK] [MASK]
+M0092726,Real Estate,Other,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] windows dispute First [MASK] [MASK]
+M0092878,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] ## Unit # [MASK] Business [MASK] [MASK] [MASK] - Lease - [MASK] Building Plastics [MASK]
+M0092879,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,[MASK] # [MASK] Business [MASK] – Letting to [MASK] [MASK] [MASK] Chemicals Limited
+M0093051,Real Estate,Lease - Granting,Real Estate,AFA - Fixed Fee (code H),GBP,"Part 2nd [MASK], The [MASK] Building, [MASK] - Lease"
+M0093216,Real Estate,Sales,Real Estate,AFA - Fixed Fee (code H),GBP,"Sale of [MASK] Court, ##-## [MASK] [MASK], [MASK]"
+M0093304,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] - [MASK]-[MASK] - [MASK] Amendment and [MASK] of [MASK] Agreement
+M0093309,ENR,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK]: [MASK] Regulations / Index Engagement Policy
+M0093535,Health Care,Regulatory Compliance,Life Sciences Health Industry,Billed at Standard Hourly Rates (code A),USD,[MASK] Specialty [MASK] - Regulatory Counsel
+M0094136,Data Privacy and Security,Document Retention/Destruction Policies,Records & E-Discovery,Billed at Standard Hourly Rates (code A),USD,[MASK] Data and Information [MASK]
+M0094374,Finance,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,Corporate Witness Training
+M0094435,Commercial Restructuring & Bankruptcy,Disputes/Adverse Proceedings,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,Eastern District of [MASK] [MASK] [MASK](#[MASK])
+M0094452,Commercial Restructuring & Bankruptcy,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,Objections to Proofs of Claim
+M0094455,Commercial Restructuring & Bankruptcy,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,[MASK] District of [MASK] [MASK] inquiries
+M0094481,Financial Services Litigation,Mortgage Loans,Non-Consumer Financial Services Litigation,Billed Hourly at Blended Rates (Typically Title Rate) (code D),USD,"[MASK], [MASK] (City of [MASK], ## [MASK] [MASK]) (NY)"
+M0094526,Commercial Restructuring & Bankruptcy,Disputes/Adverse Proceedings,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,In Re [MASK] [MASK] #### Exam
+M0094530,Commercial Restructuring & Bankruptcy,Disputes/Adverse Proceedings,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,General Bankruptcy Advice
+M0094531,Commercial Restructuring & Bankruptcy,Disputes/Adverse Proceedings,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,General [MASK] Settlement Advice
+M0094535,Commercial Restructuring & Bankruptcy,Disputes/Adverse Proceedings,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,Objections to [MASK] and [MASK]
+M0097569,Financial Services Litigation,Other,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),GBP,Dispute against International Transaction Settlement [MASK] Holding [MASK]
+M0097810,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),SGD,[MASK] [MASK] and [MASK] [MASK] - Advice on claims by [MASK] [MASK] [MASK] [MASK] [MASK]
+M0097851,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),SGD,Claim against [MASK] Shipping Line [MASK] [MASK] and/or various vessels
+M0097919,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),SGD,Claim against [MASK] Technology [MASK] [MASK]
+M0097930,Corporate/M&A,Other,Shipping,Billed at Standard Hourly Rates (code A),SGD,Shareholders' Agreement relating to shares in [MASK] [MASK] [MASK].
+M0097931,Shipping,Charterparties,Shipping,Billed at Standard Hourly Rates (code A),SGD,Claim against [MASK] Oil Trading [MASK] [MASK]
+M0097941,Shipping,Arrest and Enforcement,Shipping,Billed at Standard Hourly Rates (code A),SGD,"[MASK] Marine - ""[MASK] ## - Arrest in [MASK]"
+M0097944,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),SGD,"""[MASK] ###"" collision with ""[MASK] QUEST"" [MASK]/[MASK] ## [MASK] #### in [MASK]"
+M0097947,Employment,Employment Terms and Conditions,Shipping,Billed at Standard Hourly Rates (code A),SGD,Advice on [MASK] of Employment
+M0097948,Shipping,Other,Shipping,Billed at Standard Hourly Rates (code A),SGD,[MASK] - Oil Spill during [MASK] on ## [MASK] ####
+M0097949,Employment,Other,Shipping,Billed at Standard Hourly Rates (code A),SGD,Employment Law Advice
+M0097952,ENR,Other,Energy & Natural Resources,AFA - Fixed Fee (code H),SGD,Recognition of [MASK] Court Orders
+M0097954,ENR,Agreements/Contracts,Shipping,Billed at Standard Hourly Rates (code A),SGD,"[MASK] [MASK] No. ### of #### in the matter of an [MASK] under the [MASK] Rules of the [MASK] International [MASK] [MASK] (6th Edition, # [MASK] ####)"
+M0097956,Corporate/M&A,Contracts/Commercial Advice,Shipping,Billed at Standard Hourly Rates (code A),SGD,Advising of various agreements for rental of electric scooters
+M0098042,Employment,Other,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] - [MASK] v. Select Medical et al - Delaware State Action
+M0098270,Real Estate,Real Estate Finance û Lender,Finance,Billed at Standard Hourly Rates (code A),USD,National Industrial Portfolio [MASK]
+M0098509,Corporate/M&A,Restructuring/Reorganization,US Corporate,Billed at Standard Hourly Rates (code A),USD,New [MASK] Financing Facility
+M0098954,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,Parking [MASK] Tax ([MASK] County) ####-######
+M0098967,Labor,Unfair Labor Practice Proceedings,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK]/[MASK] Local ### Leave of Absence Unfair Labor Practice [MASK]
+M0099116,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] INFORMATION SOLUTIONS, [MASK].; [MASK] INFORMATION SERVICES, [MASK]; SELECT PORTFOLIO SERVICING"
+M0099263,Corporate/M&A,Contracts/Commercial Advice,US Corporate,Billed at Standard Hourly Rates (code A),USD,#### Review of Regulatory Matters
+M0099312,Corporate/M&A,Contracts/Commercial Advice,US Corporate,Billed at Standard Hourly Rates (code A),USD,Commercial Mortgage with [MASK] [MASK]
+M0099378,Commercial Restructuring & Bankruptcy,Workouts,Restructuring & Insolvency,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] [MASK] – Loan Document Summary
+M0099536,Financial Services Litigation,Fraud and Unfair Practices/Predatory Lending,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK] [MASK] Association in the [MASK], [MASK]."
+M0099644,Real Estate,Real Estate Finance û Lender,Finance,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] House of Philadelphia
+M0099735,Insurance Coverage,Policy Review,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,####-#### Cyber Insurance Program [MASK]
+M0099774,Tax,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,Federal Tax Advice – [MASK]-[MASK] [MASK].[MASK]. Employees
+M0100317,Product Liability,Pharmaceuticals,Life Sciences Health Industry,Billed at Hourly Override Rates (code B),USD,"[MASK]-[MASK] v. [MASK] [MASK], [MASK]., et al."
+M0100392,Real Estate,Purchases,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] Real Estate Acquisition
+M0100393,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Warehouse Expansion Project
+M0100483,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,Insurance for [MASK] Action
+M0100671,Labor,Labor Arbitrations,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] System, [MASK]., et al."
+M0101459,Civil,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,The [MASK] Litigation Matter
+M0101961,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] INFORMATION SERVICES, [MASK]; [MASK] FEDERAL CREDIT [MASK]; [MASK] [MASK] DELAWARE"
+M0101970,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] [MASK] DELAWARE; CAPITAL MANAGEMENT SERVICES, [MASK].[MASK]."
+M0101975,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK] v. [MASK] M. [MASK]; LAW OFFICES OF [MASK], [MASK], [MASK] & [MASK], [MASK]; [MASK] [MASK] DELAWARE"
+M0101999,Family Law,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] [MASK]. & [MASK] [MASK]. in the Marriage of"
+M0102003,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK],[MASK] [MASK]. v. CAPITAL [MASK] [MASK]; [MASK] FUNDING [MASK]; [MASK] [MASK] [MASK], [MASK], et al."
+M0102016,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK], et al. v. [MASK] [MASK] NATIONAL TRUST [MASK], et al."
+M0102018,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. AMERICAN AIRLINES; [MASK]"
+M0102021,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK], [MASK].; [MASK] FINANCIAL SERVICES; [MASK] OF [MASK], [MASK].[MASK].; [MASK] [MASK] DELAWARE, et al."
+M0102024,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] FUNDING, [MASK]; [MASK] [MASK] DELAWARE; [MASK] AND [MASK], [MASK]"
+M0102261,Intellectual Property,Patent,Intellectual Property,Billed at Standard Hourly Rates (code A),USD,"Re: .[MASK]. Application No. ##/###,### - [MASK] Device for use in [MASK] Therapy of [MASK] Diseases -([MASK]-[MASK] [MASK]: [MASK].[MASK])([MASK] Docket [MASK]-[MASK]-[MASK])"
+M0102429,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,Philadelphia Wage Tax
+M0103023,Labor,Other,Labor and Employment,Billed at Standard Hourly Rates (code A),USD,[MASK] [MASK] [MASK] Club Employment Matters
+M0103045,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,[MASK] California Sales Tax
+M0103046,Tax,State and Local Tax,State Tax,Billed at Standard Hourly Rates (code A),USD,California ####-#### Franchise Tax Matter
+M0103975,Employment,Other,Labor and Employment,Billed at Hourly Override Rates (code B),GBP,Review of [MASK] Executive Service Agreement and offer letter
+M0103976,Employment,Other,Labor and Employment,Billed at Hourly Override Rates (code B),GBP,Advice on [MASK] flexible contracts
+M0103977,ENR,Trade and Commodity Finance,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),GBP,[MASK] Funding Facility Security
+M0103978,Employment,Other,Labor and Employment,Billed at Hourly Override Rates (code B),GBP,[MASK] Payments Policy Review
+M0104209,Real Estate,Sale/Leaseback - Buyer or Landlord,Real Estate,Billed at Standard Hourly Rates (code A),USD,Express Oil [MASK] Option
+M0104802,Corporate/M&A,Contracts/Commercial Advice,US Corporate,Billed at Standard Hourly Rates (code A),USD,#### [MASK] [MASK] and Advertising Matters
+M0104803,Corporate/M&A,Contracts/Commercial Advice,US Corporate,Billed at Standard Hourly Rates (code A),USD,#### General Corporate Matters
+M0104805,Corporate/M&A,Contracts/Commercial Advice,US Corporate,Billed at Standard Hourly Rates (code A),USD,VA Government Contract Review
+M0104833,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,[MASK] Builders Risk Policy Insurance Coverage Dispute
+M0105404,Financial Services Regulatory,Compliance/Policies/Implementation,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Housing Finance Opinion
+M0105952,Civil,Pharmaceutical/Medical Devices,Life Sciences Health Industry,Billed at Hourly Override Rates (code B),USD,"[MASK], [MASK] v. [MASK].[MASK]. [MASK], [MASK]., et al. (NY / [MASK] [MASK] Bag)"
+M0106006,Real Estate,Real Estate Development,US Corporate,Billed at Standard Hourly Rates (code A),USD,[MASK] County Real Estate Development
+M0106219,Government Contracts & Regulated Industries,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,[MASK] Group Privacy Investigation and [MASK]
+M0106497,ENR,Other,Energy & Natural Resources,Billed at Hourly Override Rates (code B),USD,[MASK] Project ([MASK]); [MASK]: LEGAL. [MASK]; Primary [MASK]-[MASK] Attorney: [MASK] [MASK]
+M0106868,Real Estate,Other,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK] Apartments – Attorney General Complaint
+M0106891,Civil,Other,US Corporate,AFA - Contingent Fee Litigation (code G),USD,Estate of [MASK] [MASK]. [MASK] v. [MASK] [MASK]
+M0106925,Civil,Other,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),USD,"[MASK] v. [MASK], et al. (3rd Party [MASK])"
+M0107125,Real Estate,Real Estate Finance û Borrower,Finance,Billed at Standard Hourly Rates (code A),USD,"[MASK] Shopping Center $##,###,### Acquisition Financing from Regions [MASK]"
+M0107169,Civil,Construction/Engineering,Complex Litigation Group,Billed at Standard Hourly Rates (code A),USD,[MASK] Management [MASK] Contract Review
+M0107357,Media & Entertainment,Advertising,Entertainment & Media Industry,Billed at Standard Hourly Rates (code A),USD,[MASK]-[MASK] Loyalty Program Analysis and Counseling
+M0107589,Insurance Coverage,Other,Insurance Recovery,Billed at Standard Hourly Rates (code A),USD,Security Incident Response Matters
+M0107683,Financial Services Litigation,Other,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. ALLIED [MASK] [MASK]; [MASK] FUNDING [MASK]"
+M0107993,Real Estate,Special Exceptions/Permits,Real Estate,Billed at Standard Hourly Rates (code A),USD,[MASK]/[MASK] for Theater [MASK] - Village at [MASK]
+M0108217,Financial Services Litigation,Mortgage Loans,Non-Consumer Financial Services Litigation,Billed at Standard Hourly Rates (code A),USD,"[MASK], [MASK] v. [MASK] [MASK] NATIONAL ASSOCIATION; [MASK], [MASK] & [MASK], [MASK]"
+M0108484,Government Contracts & Regulated Industries,Compliance Assessment,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,Trade Compliance Consulting
+M0108669,Real Estate,Sale/Leaseback - Buyer or Landlord,Real Estate,Billed at Standard Hourly Rates (code A),USD,National Capital [MASK] of [MASK] Lease
+M0108824,Data Privacy and Security,Compliance Advice,Commercial Disputes EME,Billed at Standard Hourly Rates (code A),EUR,GDPR compliance advice
+M0109046,Exports/Customs/Trade,Other,Global Regulatory Enforcement,Billed at Standard Hourly Rates (code A),USD,[MASK] Country of Origin
+M0109080,Data Privacy and Security,Other,Data Security & Privacy,Billed at Hourly Override Rates (code B),USD,Information [MASK] and Handling Policies
+M0109157,Intellectual Property,Patent,Intellectual Property,AFA - Fixed Fee (code H),USD,[MASK] Line Patents v. [MASK]
+M0109555,US Government Relations,General State,Global Regulatory Enforcement,AFA - Fixed Fee (code H),USD,Phase [MASK]-[MASK] GA Lobbying
+M0109698,Tax,Other,US Corporate,Billed at Standard Hourly Rates (code A),USD,General Structuring Advice
+M0109830,ENR,Energy,Energy & Natural Resources,Billed at Standard Hourly Rates (code A),SGD,[MASK] Oil - Advice on [MASK] Incident

@@ -1,0 +1,1001 @@
+item_id,client_cluster,practice_group,early_bin
+M0000026,1,Complex Litigation Group,<5
+M0000027,1,Complex Litigation Group,5-15
+M0000068,1,Life Sciences Health Industry,>=40
+M0000130,1,Global Regulatory Enforcement,>=40
+M0000831,2,Global Regulatory Enforcement,>=40
+M0001878,3,Labor and Employment,15-40
+M0001988,4,Global Regulatory Enforcement,>=40
+M0001997,5,Finance,15-40
+M0002358,6,Energy & Natural Resources,>=40
+M0002515,7,Intellectual Property,<5
+M0003081,8,US Corporate,<5
+M0003095,8,Real Estate,5-15
+M0003379,9,US Corporate,15-40
+M0003463,9,Life Sciences Health Industry,>=40
+M0003467,9,Life Sciences Health Industry,>=40
+M0003599,10,Shipping,5-15
+M0004216,10,Finance,15-40
+M0004244,10,Shipping,<5
+M0005097,11,State Tax,>=40
+M0005098,11,State Tax,5-15
+M0005213,12,Energy & Natural Resources,15-40
+M0005219,12,Data Security & Privacy,5-15
+M0005323,13,Complex Litigation Group,15-40
+M0005328,13,Consumer Banking Regulatory & Litigation,5-15
+M0005432,13,Complex Litigation Group,5-15
+M0006068,14,Energy & Natural Resources,5-15
+M0006782,15,Real Estate,<5
+M0006794,16,Restructuring & Insolvency,5-15
+M0007075,17,Complex Litigation Group,15-40
+M0007195,18,Labor and Employment,<5
+M0007256,19,Global Regulatory Enforcement,<5
+M0007934,20,Restructuring & Insolvency,<5
+M0007952,21,Life Sciences Health Industry,>=40
+M0008211,22,Insurance Recovery,5-15
+M0008219,22,Insurance Recovery,<5
+M0008607,23,Restructuring & Insolvency,15-40
+M0008734,24,Global Regulatory Enforcement,5-15
+M0008781,24,Global Regulatory Enforcement,5-15
+M0008800,24,Real Estate,5-15
+M0009048,25,State Tax,5-15
+M0009605,26,Shipping,15-40
+M0009796,27,Finance,15-40
+M0009876,28,Energy & Natural Resources,<5
+M0009960,29,Real Estate,15-40
+M0010205,30,Finance,15-40
+M0010250,31,State Tax,<5
+M0010282,32,Restructuring & Insolvency,15-40
+M0010675,33,Complex Litigation Group,15-40
+M0010858,34,Restructuring & Insolvency,>=40
+M0010859,34,Restructuring & Insolvency,5-15
+M0010932,35,Energy & Natural Resources,<5
+M0010939,36,Real Estate,15-40
+M0011013,37,US Corporate,<5
+M0011247,38,HK Litigation 3,<5
+M0011351,39,HK Corporate,15-40
+M0011574,40,HK Litigation 3,5-15
+M0011589,41,HK Corporate,15-40
+M0011598,42,HK Litigation 3,<5
+M0011770,43,HK Litigation 3,<5
+M0011771,43,HK Litigation 3,<5
+M0011772,43,HK Litigation 3,<5
+M0011773,43,HK Litigation 3,<5
+M0011775,43,HK Litigation 3,<5
+M0011792,43,HK Litigation 3,<5
+M0011793,43,HK Litigation 3,<5
+M0011813,43,HK Litigation 3,<5
+M0011815,43,HK Litigation 3,<5
+M0011817,43,HK Litigation 3,<5
+M0012206,44,HK Litigation 2,>=40
+M0012252,45,HK Litigation 3,5-15
+M0012629,46,HK Litigation 3,<5
+M0012643,47,HK Litigation 3,<5
+M0012724,48,HK Litigation 3,>=40
+M0013083,49,HK Property,<5
+M0013198,50,HK Litigation 3,<5
+M0013265,51,HK Litigation 3,<5
+M0013478,52,HK Litigation 3,<5
+M0013554,53,HK Litigation 3,<5
+M0013634,54,HK Litigation 3,5-15
+M0013771,55,HK Litigation 3,<5
+M0014041,56,HK Litigation 3,5-15
+M0014044,56,HK Corporate 2,15-40
+M0014158,57,HK Corporate,15-40
+M0014229,58,HK Property,15-40
+M0014352,59,HK Litigation 3,<5
+M0014595,60,HK Corporate,15-40
+M0014599,60,HK Corporate,15-40
+M0014723,61,Real Estate,>=40
+M0014880,62,Data Security & Privacy,5-15
+M0014909,62,Labor and Employment,5-15
+M0014935,63,Insurance Recovery,5-15
+M0014940,63,Non-Consumer Financial Services Litigation,15-40
+M0015015,64,European & Middle East Corporate,15-40
+M0015307,65,Global Regulatory Enforcement,5-15
+M0015316,65,Global Regulatory Enforcement,5-15
+M0015323,65,Global Regulatory Enforcement,15-40
+M0015325,65,Global Regulatory Enforcement,15-40
+M0015373,65,Life Sciences Health Industry,5-15
+M0015529,66,US Corporate,>=40
+M0015578,67,Entertainment & Media Industry,<5
+M0015579,67,Entertainment & Media Industry,<5
+M0015597,68,Real Estate,15-40
+M0015764,69,Complex Litigation Group,<5
+M0015922,70,US Corporate,15-40
+M0015977,71,US Corporate,<5
+M0016699,72,Complex Litigation Group,<5
+M0016700,72,Complex Litigation Group,<5
+M0018262,73,Complex Litigation Group,>=40
+M0018270,73,Complex Litigation Group,5-15
+M0018271,73,Complex Litigation Group,>=40
+M0018282,73,Complex Litigation Group,5-15
+M0018459,74,Intellectual Property,15-40
+M0018628,75,Finance,>=40
+M0018791,76,Complex Litigation Group,>=40
+M0018971,77,Intellectual Property,15-40
+M0018980,77,Intellectual Property,<5
+M0021901,78,Finance,5-15
+M0022153,79,Insurance Recovery,5-15
+M0022180,80,Insurance Recovery,15-40
+M0022206,81,Finance,15-40
+M0022442,82,Data Security & Privacy,5-15
+M0022448,82,Real Estate,<5
+M0022594,83,Global Regulatory Enforcement,5-15
+M0023410,84,Energy & Natural Resources,>=40
+M0023825,85,Data Security & Privacy,15-40
+M0023828,85,Data Security & Privacy,15-40
+M0024271,86,Intellectual Property,5-15
+M0024299,87,Finance,15-40
+M0024587,88,State Tax,>=40
+M0025504,89,Life Sciences Health Industry,<5
+M0025775,90,Complex Litigation Group,15-40
+M0025789,90,Complex Litigation Group,<5
+M0025792,90,Complex Litigation Group,15-40
+M0025793,90,Complex Litigation Group,<5
+M0025796,90,Complex Litigation Group,15-40
+M0025797,90,Complex Litigation Group,>=40
+M0025800,90,Complex Litigation Group,15-40
+M0025869,91,Appellate Litigation,15-40
+M0025888,91,Real Estate,<5
+M0026035,92,US Corporate,>=40
+M0026075,93,Finance,5-15
+M0026131,93,Labor and Employment,>=40
+M0026153,94,Complex Litigation Group,5-15
+M0026247,95,Restructuring & Insolvency,5-15
+M0026400,96,Intellectual Property,5-15
+M0026412,96,Intellectual Property,15-40
+M0026427,96,Intellectual Property,>=40
+M0026442,96,Intellectual Property,15-40
+M0026445,96,Intellectual Property,>=40
+M0026889,97,Labor and Employment,15-40
+M0027913,98,Complex Litigation Group,>=40
+M0028113,99,Entertainment & Media Industry,5-15
+M0028243,100,Real Estate,5-15
+M0028396,101,Non-Consumer Financial Services Litigation,5-15
+M0028397,101,Non-Consumer Financial Services Litigation,<5
+M0028398,101,Non-Consumer Financial Services Litigation,>=40
+M0028399,101,Non-Consumer Financial Services Litigation,15-40
+M0028624,102,Real Estate,5-15
+M0028658,103,Funds and Investment Management,15-40
+M0028798,104,Non-Consumer Financial Services Litigation,5-15
+M0028803,104,Non-Consumer Financial Services Litigation,<5
+M0029232,105,Complex Litigation Group,5-15
+M0029233,105,Complex Litigation Group,5-15
+M0029236,105,Complex Litigation Group,<5
+M0029238,105,Complex Litigation Group,<5
+M0029242,105,Labor and Employment,>=40
+M0029246,105,Complex Litigation Group,<5
+M0029365,106,Entertainment & Media Industry,5-15
+M0029366,106,Entertainment & Media Industry,5-15
+M0029370,106,Entertainment & Media Industry,5-15
+M0029656,107,Energy & Natural Resources,>=40
+M0029785,108,Non-Consumer Financial Services Litigation,15-40
+M0029812,109,Entertainment & Media Industry,5-15
+M0029881,110,Non-Consumer Financial Services Litigation,5-15
+M0030206,111,Life Sciences Health Industry,15-40
+M0030400,112,Non-Consumer Financial Services Litigation,<5
+M0030403,112,Non-Consumer Financial Services Litigation,5-15
+M0030899,113,Data Security & Privacy,5-15
+M0031413,114,Non-Consumer Financial Services Litigation,5-15
+M0031414,114,Non-Consumer Financial Services Litigation,15-40
+M0031419,114,Non-Consumer Financial Services Litigation,<5
+M0031421,114,Non-Consumer Financial Services Litigation,<5
+M0031422,114,Non-Consumer Financial Services Litigation,5-15
+M0031429,114,Non-Consumer Financial Services Litigation,5-15
+M0031436,114,Non-Consumer Financial Services Litigation,5-15
+M0031440,114,Non-Consumer Financial Services Litigation,5-15
+M0031442,114,Non-Consumer Financial Services Litigation,5-15
+M0031443,114,Non-Consumer Financial Services Litigation,<5
+M0031444,114,Non-Consumer Financial Services Litigation,5-15
+M0031447,114,Non-Consumer Financial Services Litigation,5-15
+M0031448,114,Non-Consumer Financial Services Litigation,<5
+M0031451,114,Non-Consumer Financial Services Litigation,5-15
+M0031457,114,Non-Consumer Financial Services Litigation,5-15
+M0031458,114,Non-Consumer Financial Services Litigation,15-40
+M0031471,114,Non-Consumer Financial Services Litigation,<5
+M0031474,114,Non-Consumer Financial Services Litigation,15-40
+M0031481,114,Non-Consumer Financial Services Litigation,15-40
+M0031484,114,Non-Consumer Financial Services Litigation,5-15
+M0031498,114,Non-Consumer Financial Services Litigation,>=40
+M0031500,114,Non-Consumer Financial Services Litigation,5-15
+M0031502,114,Non-Consumer Financial Services Litigation,<5
+M0031507,114,Non-Consumer Financial Services Litigation,<5
+M0031643,115,Finance,>=40
+M0031919,116,Complex Litigation Group,<5
+M0031921,116,Complex Litigation Group,5-15
+M0031922,116,Complex Litigation Group,<5
+M0031923,116,Complex Litigation Group,5-15
+M0031988,117,Entertainment & Media Industry,<5
+M0032202,118,State Tax,>=40
+M0032553,119,Non-Consumer Financial Services Litigation,>=40
+M0032642,119,Non-Consumer Financial Services Litigation,5-15
+M0032644,119,Non-Consumer Financial Services Litigation,<5
+M0032991,120,Entertainment & Media Industry,5-15
+M0033028,121,Non-Consumer Financial Services Litigation,5-15
+M0033032,121,Non-Consumer Financial Services Litigation,<5
+M0033105,121,Non-Consumer Financial Services Litigation,<5
+M0033125,121,Non-Consumer Financial Services Litigation,5-15
+M0033131,121,Non-Consumer Financial Services Litigation,5-15
+M0033135,121,Non-Consumer Financial Services Litigation,<5
+M0033156,121,Non-Consumer Financial Services Litigation,<5
+M0033348,122,Entertainment & Media Industry,>=40
+M0033549,123,US Corporate,15-40
+M0033670,124,Entertainment & Media Industry,15-40
+M0033696,125,Insurance Recovery,15-40
+M0033990,126,Finance,15-40
+M0034035,127,Entertainment & Media Industry,<5
+M0034717,128,Finance,<5
+M0034721,128,Finance,15-40
+M0034771,129,Intellectual Property,5-15
+M0034802,130,Energy & Natural Resources,<5
+M0034862,131,Non-Consumer Financial Services Litigation,>=40
+M0034903,132,Intellectual Property,15-40
+M0034904,132,Complex Litigation Group,5-15
+M0035115,133,Non-Consumer Financial Services Litigation,<5
+M0036124,134,Entertainment & Media Industry,5-15
+M0036143,135,HK Property,5-15
+M0036177,136,HK Finance,15-40
+M0036209,137,HK Property,5-15
+M0036350,138,HK Corporate 2,>=40
+M0036728,139,HK Litigation 2,15-40
+M0036763,140,HK Finance,>=40
+M0036764,140,HK Corporate 2,<5
+M0036771,140,Consumer Banking Regulatory & Litigation,5-15
+M0036797,141,HK Litigation 3,<5
+M0036827,142,HK Litigation 3,>=40
+M0036833,143,HK Litigation 3,15-40
+M0036834,143,HK Litigation 3,15-40
+M0036873,144,HK Finance,5-15
+M0036999,145,HK Litigation 3,5-15
+M0037415,146,Shipping,5-15
+M0037416,146,Shipping,<5
+M0037433,147,HK Property,5-15
+M0037562,148,HK Litigation 3,<5
+M0037751,149,Asia Corporate,5-15
+M0037759,150,Asia Corporate,15-40
+M0037760,150,Asia Corporate,15-40
+M0037801,151,HK Corporate,5-15
+M0037826,152,Shipping,>=40
+M0037992,153,HK Litigation 3,<5
+M0038011,154,Energy & Natural Resources,5-15
+M0038016,154,Energy & Natural Resources,5-15
+M0038019,154,Energy & Natural Resources,15-40
+M0038025,154,Energy & Natural Resources,>=40
+M0038075,155,HK Property,5-15
+M0038077,156,HK Corporate,5-15
+M0038521,157,Finance,>=40
+M0038556,158,Finance,15-40
+M0038941,159,Real Estate,5-15
+M0039078,160,Shipping,15-40
+M0039293,161,Real Estate,5-15
+M0039457,162,Intellectual Property,15-40
+M0039497,163,Energy & Natural Resources,<5
+M0039499,163,Real Estate,>=40
+M0039640,164,HK Property,5-15
+M0039952,165,European & Middle East Corporate,15-40
+M0040261,166,Energy & Natural Resources,>=40
+M0040268,167,HK Property,5-15
+M0040305,168,Entertainment & Media Industry,5-15
+M0040680,169,Real Estate,5-15
+M0040704,170,Entertainment & Media Industry,5-15
+M0040762,171,US Corporate,5-15
+M0040818,172,US Corporate,5-15
+M0040821,172,US Corporate,5-15
+M0041010,173,Energy & Natural Resources,>=40
+M0041245,174,Energy & Natural Resources,5-15
+M0041562,175,Complex Litigation Group,5-15
+M0041584,176,HK Finance,5-15
+M0041919,177,Funds and Investment Management,>=40
+M0041949,178,Global Regulatory Enforcement,5-15
+M0042074,179,Intellectual Property,15-40
+M0042696,180,Intellectual Property,<5
+M0042724,181,Global Regulatory Enforcement,5-15
+M0042974,182,HK Corporate,5-15
+M0043061,183,Global Regulatory Enforcement,5-15
+M0043107,184,Complex Litigation Group,<5
+M0043330,185,Intellectual Property,<5
+M0043449,186,HK Property,5-15
+M0043450,186,HK Property,5-15
+M0043452,186,HK Property,5-15
+M0043689,187,Finance,>=40
+M0043702,187,Finance,>=40
+M0043847,188,Global Regulatory Enforcement,5-15
+M0043962,189,Shipping,5-15
+M0044005,190,Intellectual Property,15-40
+M0044051,191,European & Middle East Corporate,>=40
+M0044111,192,HK Litigation 3,<5
+M0044205,193,HK Litigation 2,15-40
+M0044256,194,Complex Litigation Group,5-15
+M0044778,195,Real Estate,5-15
+M0045013,196,Finance,>=40
+M0045114,197,Real Estate,<5
+M0045170,198,Finance,15-40
+M0045203,199,Shipping,5-15
+M0045466,200,Intellectual Property,15-40
+M0045491,201,Finance,5-15
+M0045503,202,Energy & Natural Resources,15-40
+M0045543,203,Asia Corporate,5-15
+M0045994,204,Energy & Natural Resources,15-40
+M0046009,205,Entertainment & Media Industry,>=40
+M0046064,206,Data Security & Privacy,15-40
+M0046445,207,Consumer Banking Regulatory & Litigation,<5
+M0046503,208,US Corporate,5-15
+M0046734,209,Complex Litigation Group,5-15
+M0046756,210,Consumer Banking Regulatory & Litigation,<5
+M0046834,211,Entertainment & Media Industry,5-15
+M0046918,212,Shipping,5-15
+M0046957,213,Real Estate,5-15
+M0047012,214,Insurance Recovery,<5
+M0047066,215,Intellectual Property,5-15
+M0047151,216,US Corporate,>=40
+M0047197,217,Funds and Investment Management,15-40
+M0047259,218,HK Litigation 2,15-40
+M0047676,219,Global Regulatory Enforcement,15-40
+M0047913,220,HK Property,<5
+M0048352,221,Energy & Natural Resources,>=40
+M0048449,222,Entertainment & Media Industry,5-15
+M0048476,223,Global Regulatory Enforcement,>=40
+M0048516,224,Real Estate,>=40
+M0048539,225,Non-Consumer Financial Services Litigation,5-15
+M0048540,225,Non-Consumer Financial Services Litigation,5-15
+M0048543,225,Non-Consumer Financial Services Litigation,<5
+M0048544,225,Non-Consumer Financial Services Litigation,5-15
+M0048748,226,Intellectual Property,15-40
+M0048872,227,Shipping,15-40
+M0048960,228,HK Property,5-15
+M0049026,229,HK Finance,<5
+M0049030,229,HK Corporate 2,>=40
+M0049107,230,Labor and Employment,<5
+M0049135,231,Complex Litigation Group,<5
+M0049145,232,US Corporate,5-15
+M0049183,233,European & Middle East Corporate,15-40
+M0049202,234,Real Estate,<5
+M0049233,235,HK Litigation 2,<5
+M0049389,236,HK Litigation 3,15-40
+M0049395,237,Life Sciences Health Industry,5-15
+M0049398,238,US Corporate,5-15
+M0049444,239,HK Litigation 3,<5
+M0049447,240,Energy & Natural Resources,>=40
+M0049520,241,Data Security & Privacy,<5
+M0049604,242,US Corporate,>=40
+M0049628,243,Entertainment & Media Industry,5-15
+M0049637,244,Entertainment & Media Industry,15-40
+M0049701,245,Energy & Natural Resources,15-40
+M0049704,245,Energy & Natural Resources,15-40
+M0049737,246,Labor and Employment,5-15
+M0049860,247,Complex Litigation Group,15-40
+M0049923,248,Real Estate,15-40
+M0049935,249,Intellectual Property,5-15
+M0049966,250,Energy & Natural Resources,15-40
+M0050449,251,Shipping,5-15
+M0050472,252,Energy & Natural Resources,5-15
+M0050512,253,Non-Consumer Financial Services Litigation,15-40
+M0050547,254,Energy & Natural Resources,15-40
+M0050548,254,Shipping,>=40
+M0050587,255,US Corporate,5-15
+M0050636,256,Real Estate,5-15
+M0050637,256,Real Estate,5-15
+M0050876,257,US Corporate,5-15
+M0050992,258,Restructuring & Insolvency,15-40
+M0051006,259,Complex Litigation Group,15-40
+M0051023,260,Intellectual Property,5-15
+M0051044,261,US Corporate,5-15
+M0051055,262,HK Litigation 3,5-15
+M0051207,263,Finance,5-15
+M0051297,264,Shipping,>=40
+M0051335,265,Energy & Natural Resources,>=40
+M0051366,266,Energy & Natural Resources,5-15
+M0051430,267,State Tax,>=40
+M0051457,268,State Tax,15-40
+M0051491,269,Finance,5-15
+M0051537,270,Complex Litigation Group,5-15
+M0051601,271,Life Sciences Health Industry,5-15
+M0051619,272,Real Estate,<5
+M0051647,273,Commercial Disputes EME,5-15
+M0051903,274,Consumer Banking Regulatory & Litigation,5-15
+M0051920,275,European & Middle East Corporate,5-15
+M0051921,275,European & Middle East Corporate,15-40
+M0051946,276,Labor and Employment,5-15
+M0051966,277,Real Estate,5-15
+M0052014,278,Real Estate,15-40
+M0052031,279,Insurance Recovery,<5
+M0052064,280,Consumer Banking Regulatory & Litigation,15-40
+M0052086,281,Life Sciences Health Industry,5-15
+M0052090,282,Global Regulatory Enforcement,5-15
+M0052093,283,European & Middle East Corporate,>=40
+M0052097,284,Consumer Banking Regulatory & Litigation,<5
+M0052126,285,European & Middle East Corporate,5-15
+M0052190,286,Consumer Banking Regulatory & Litigation,15-40
+M0052193,287,Consumer Banking Regulatory & Litigation,5-15
+M0052194,288,European & Middle East Corporate,5-15
+M0052199,289,Consumer Banking Regulatory & Litigation,<5
+M0052200,289,Labor and Employment,15-40
+M0052205,290,Finance,15-40
+M0052228,291,European & Middle East Corporate,15-40
+M0052234,292,Life Sciences Health Industry,5-15
+M0052249,293,Intellectual Property,5-15
+M0052252,294,Global Regulatory Enforcement,15-40
+M0052265,295,Energy & Natural Resources,5-15
+M0052299,296,Data Security & Privacy,15-40
+M0052301,297,Labor and Employment,5-15
+M0052349,298,Shipping,15-40
+M0052355,299,European & Middle East Corporate,15-40
+M0052356,299,Labor and Employment,15-40
+M0052408,300,European & Middle East Corporate,15-40
+M0052424,301,European & Middle East Corporate,5-15
+M0052444,302,HK Litigation 3,5-15
+M0052449,303,Commercial Disputes EME,<5
+M0052463,304,European & Middle East Corporate,5-15
+M0052478,305,State Tax,<5
+M0052499,306,HK Litigation 3,5-15
+M0052521,307,Data Security & Privacy,15-40
+M0052548,308,Insurance Recovery,>=40
+M0052561,309,HK Litigation 2,5-15
+M0052575,310,Real Estate,5-15
+M0052578,310,Real Estate,5-15
+M0052580,310,Real Estate,5-15
+M0052669,311,European & Middle East Corporate,>=40
+M0052674,312,Life Sciences Health Industry,5-15
+M0052675,313,Energy & Natural Resources,15-40
+M0052677,314,US Corporate,15-40
+M0052678,315,European & Middle East Corporate,>=40
+M0052704,316,Entertainment & Media Industry,15-40
+M0052709,317,Finance,15-40
+M0052717,318,State Tax,5-15
+M0052724,319,Funds and Investment Management,5-15
+M0052729,320,State Tax,>=40
+M0052751,321,Intellectual Property,5-15
+M0052765,322,Energy & Natural Resources,>=40
+M0052773,323,HK Property,<5
+M0052779,324,Commercial Disputes EME,15-40
+M0052831,325,Data Security & Privacy,15-40
+M0052843,326,HK Property,>=40
+M0052857,327,HK Litigation 3,<5
+M0052889,328,State Tax,>=40
+M0052907,329,Finance,5-15
+M0052927,330,European & Middle East Corporate,5-15
+M0052933,331,Entertainment & Media Industry,5-15
+M0052939,332,Insurance Recovery,15-40
+M0052957,333,HK Litigation 2,5-15
+M0052965,334,Funds and Investment Management,<5
+M0052968,335,Entertainment & Media Industry,15-40
+M0053001,336,Energy & Natural Resources,5-15
+M0053013,337,Insurance Recovery,>=40
+M0053051,338,Real Estate,15-40
+M0053059,338,Real Estate,<5
+M0053079,339,Insurance Recovery,15-40
+M0053105,340,Entertainment & Media Industry,5-15
+M0053162,341,Intellectual Property,5-15
+M0053193,342,Asia Corporate,5-15
+M0053205,343,Real Estate,5-15
+M0053219,344,European & Middle East Corporate,15-40
+M0053245,345,Insurance Recovery,5-15
+M0053250,346,US Corporate,15-40
+M0053279,347,HK Finance,15-40
+M0053296,348,Energy & Natural Resources,15-40
+M0053311,349,Real Estate,15-40
+M0053352,350,Commercial Disputes EME,5-15
+M0053362,351,Restructuring & Insolvency,15-40
+M0053368,352,Energy & Natural Resources,15-40
+M0053379,353,Finance,>=40
+M0053384,354,Commercial Disputes EME,15-40
+M0053402,355,HK Corporate,<5
+M0053406,356,Non-Consumer Financial Services Litigation,<5
+M0053407,356,Non-Consumer Financial Services Litigation,<5
+M0053408,356,Non-Consumer Financial Services Litigation,5-15
+M0053409,356,Non-Consumer Financial Services Litigation,5-15
+M0053411,356,Non-Consumer Financial Services Litigation,5-15
+M0053415,356,Non-Consumer Financial Services Litigation,<5
+M0053419,356,Non-Consumer Financial Services Litigation,<5
+M0053422,356,Non-Consumer Financial Services Litigation,<5
+M0053425,356,Non-Consumer Financial Services Litigation,<5
+M0053426,356,Non-Consumer Financial Services Litigation,<5
+M0053427,356,Non-Consumer Financial Services Litigation,5-15
+M0053430,356,Non-Consumer Financial Services Litigation,<5
+M0053432,356,Non-Consumer Financial Services Litigation,<5
+M0053434,356,Non-Consumer Financial Services Litigation,<5
+M0053435,356,Non-Consumer Financial Services Litigation,<5
+M0053437,356,Non-Consumer Financial Services Litigation,<5
+M0053452,356,Non-Consumer Financial Services Litigation,5-15
+M0053454,356,Non-Consumer Financial Services Litigation,5-15
+M0053539,357,Insurance Recovery,>=40
+M0053540,357,Insurance Recovery,5-15
+M0053552,358,Energy & Natural Resources,5-15
+M0053560,359,European & Middle East Corporate,5-15
+M0053578,360,HK Corporate,5-15
+M0053589,361,Data Security & Privacy,5-15
+M0053598,362,Appellate Litigation,>=40
+M0053607,363,Data Security & Privacy,>=40
+M0053640,364,Data Security & Privacy,5-15
+M0053648,365,European & Middle East Corporate,5-15
+M0053669,366,Labor and Employment,>=40
+M0053680,367,HK Litigation 2,>=40
+M0053700,368,Intellectual Property,15-40
+M0053747,369,Entertainment & Media Industry,5-15
+M0053757,370,European & Middle East Corporate,>=40
+M0053766,371,State Tax,15-40
+M0053780,372,Real Estate,<5
+M0053785,373,HK Corporate,>=40
+M0053812,374,Real Estate,<5
+M0053855,375,Complex Litigation Group,<5
+M0053887,376,HK Property,<5
+M0053907,377,HK Litigation 2,5-15
+M0053998,378,Funds and Investment Management,5-15
+M0054027,379,US Corporate,15-40
+M0054034,380,Finance,15-40
+M0054037,381,Global Regulatory Enforcement,5-15
+M0054057,382,Restructuring & Insolvency,5-15
+M0054088,383,US Corporate,>=40
+M0054100,384,Complex Litigation Group,5-15
+M0054112,385,Global Regulatory Enforcement,5-15
+M0054119,386,Energy & Natural Resources,15-40
+M0054127,387,Real Estate,15-40
+M0054210,388,Consumer Banking Regulatory & Litigation,15-40
+M0054228,389,State Tax,<5
+M0054233,390,Consumer Banking Regulatory & Litigation,5-15
+M0054234,391,Data Security & Privacy,>=40
+M0054273,392,Energy & Natural Resources,<5
+M0054275,393,Data Security & Privacy,<5
+M0054292,394,Energy & Natural Resources,>=40
+M0054300,395,Shipping,>=40
+M0054302,395,Shipping,5-15
+M0054320,396,Finance,5-15
+M0054331,397,Asia Corporate,5-15
+M0054332,398,US Corporate,15-40
+M0054391,399,HK Corporate,5-15
+M0054456,400,Global Regulatory Enforcement,>=40
+M0054464,401,HK Litigation 3,5-15
+M0054470,402,HK Litigation 3,15-40
+M0054480,403,Real Estate,5-15
+M0054484,404,European & Middle East Corporate,>=40
+M0054530,405,Insurance Recovery,5-15
+M0054558,406,European & Middle East Corporate,15-40
+M0054575,407,US Corporate,15-40
+M0054618,408,HK Corporate,<5
+M0054638,409,Finance,>=40
+M0054677,410,HK Litigation 2,15-40
+M0054688,411,HK Corporate,<5
+M0054728,412,HK Corporate,<5
+M0054735,413,Complex Litigation Group,>=40
+M0054740,414,Insurance Recovery,5-15
+M0054753,415,Real Estate,5-15
+M0054778,416,Entertainment & Media Industry,15-40
+M0054789,417,Real Estate,5-15
+M0054790,418,Entertainment & Media Industry,15-40
+M0054839,419,HK Corporate,15-40
+M0054849,420,HK Property,5-15
+M0054876,421,Life Sciences Health Industry,>=40
+M0054903,422,Entertainment & Media Industry,5-15
+M0054945,423,Labor and Employment,5-15
+M0054957,424,HK Corporate,>=40
+M0054960,425,HK Corporate,5-15
+M0054963,426,HK Corporate,<5
+M0054993,427,European & Middle East Corporate,5-15
+M0054996,428,US Corporate,5-15
+M0055018,429,HK Property,15-40
+M0055032,430,Energy & Natural Resources,5-15
+M0055049,431,Energy & Natural Resources,15-40
+M0055050,432,Consumer Banking Regulatory & Litigation,15-40
+M0055056,433,Real Estate,5-15
+M0055069,434,Energy & Natural Resources,15-40
+M0055070,435,Commercial Disputes EME,15-40
+M0055078,436,Real Estate,15-40
+M0055090,437,Energy & Natural Resources,15-40
+M0055092,438,HK Corporate,<5
+M0055108,439,Real Estate,>=40
+M0055112,440,Energy & Natural Resources,15-40
+M0055116,441,Non-Consumer Financial Services Litigation,15-40
+M0055139,442,US Corporate,15-40
+M0055164,443,Entertainment & Media Industry,<5
+M0055191,444,Shipping,15-40
+M0055192,445,Funds and Investment Management,15-40
+M0055204,446,Real Estate,15-40
+M0055226,447,Labor and Employment,<5
+M0055228,448,Labor and Employment,5-15
+M0055252,449,HK Litigation 2,<5
+M0055306,450,HK Corporate 2,15-40
+M0055313,451,US Corporate,<5
+M0055314,451,US Corporate,15-40
+M0055364,452,European & Middle East Corporate,5-15
+M0055367,453,HK Corporate 2,>=40
+M0055415,454,Appellate Litigation,5-15
+M0055462,455,Insurance Recovery,>=40
+M0055472,456,Commercial Disputes EME,5-15
+M0055480,457,US Corporate,5-15
+M0055491,458,Complex Litigation Group,15-40
+M0055510,459,Shipping,5-15
+M0055541,460,HK Litigation 2,15-40
+M0055543,461,HK Corporate,5-15
+M0055544,461,HK Corporate,<5
+M0055578,462,HK Litigation 2,>=40
+M0055583,463,US Corporate,<5
+M0055610,464,HK Property,<5
+M0055632,465,Insurance Recovery,15-40
+M0055669,466,US Corporate,<5
+M0055673,467,Energy & Natural Resources,>=40
+M0055677,468,State Tax,5-15
+M0055680,469,HK Corporate 2,15-40
+M0055689,470,Real Estate,5-15
+M0055691,471,Data Security & Privacy,>=40
+M0055693,472,Life Sciences Health Industry,15-40
+M0055708,473,Labor and Employment,>=40
+M0055722,474,HK Litigation 3,>=40
+M0055780,475,Finance,5-15
+M0055825,476,US Corporate,15-40
+M0055855,477,Entertainment & Media Industry,5-15
+M0055993,478,Entertainment & Media Industry,5-15
+M0056017,479,US Corporate,>=40
+M0056135,480,Real Estate,5-15
+M0056157,481,Insurance Recovery,15-40
+M0056239,482,Data Security & Privacy,15-40
+M0056421,483,Real Estate,5-15
+M0056474,484,Legal Expense,5-15
+M0059973,485,HK Litigation 3,<5
+M0059981,485,Energy & Natural Resources,5-15
+M0060323,485,Consumer Banking Regulatory & Litigation,<5
+M0060389,485,US Corporate,5-15
+M0060750,486,Energy & Natural Resources,5-15
+M0060753,486,Energy & Natural Resources,5-15
+M0060768,486,Energy & Natural Resources,15-40
+M0060769,486,Energy & Natural Resources,15-40
+M0061092,487,Intellectual Property,<5
+M0061209,487,Intellectual Property,15-40
+M0061247,488,Finance,>=40
+M0061272,488,US Corporate,15-40
+M0061294,488,US Corporate,15-40
+M0061329,489,US Corporate,>=40
+M0061767,490,Real Estate,5-15
+M0061790,491,Intellectual Property,>=40
+M0061798,491,Intellectual Property,15-40
+M0062589,492,Shipping,5-15
+M0062617,492,Shipping,>=40
+M0062628,492,Real Estate,5-15
+M0062629,492,Real Estate,5-15
+M0062630,492,Real Estate,15-40
+M0062677,493,Global Regulatory Enforcement,15-40
+M0062772,494,European & Middle East Corporate,<5
+M0062773,494,European & Middle East Corporate,<5
+M0062777,494,European & Middle East Corporate,<5
+M0062892,495,Energy & Natural Resources,5-15
+M0062960,496,US Corporate,>=40
+M0064427,497,Real Estate,5-15
+M0064464,498,Funds and Investment Management,15-40
+M0064550,499,US Corporate,>=40
+M0064725,500,US Corporate,15-40
+M0068316,501,Consumer Banking Regulatory & Litigation,15-40
+M0068514,502,Intellectual Property,15-40
+M0068788,503,Funds and Investment Management,>=40
+M0069260,504,Finance,>=40
+M0070107,505,Intellectual Property,>=40
+M0070163,505,Global Regulatory Enforcement,<5
+M0070392,505,Non-Consumer Financial Services Litigation,5-15
+M0070394,505,Non-Consumer Financial Services Litigation,5-15
+M0070975,506,HK Litigation 3,5-15
+M0072506,507,Records & E-Discovery,5-15
+M0072985,508,Restructuring & Insolvency,15-40
+M0073221,509,Labor and Employment,5-15
+M0073339,510,Complex Litigation Group,15-40
+M0073346,510,Complex Litigation Group,>=40
+M0074412,511,Real Estate,5-15
+M0074456,512,Energy & Natural Resources,5-15
+M0074507,513,Finance,15-40
+M0074674,514,US Corporate,5-15
+M0074675,514,US Corporate,5-15
+M0074718,515,Global Regulatory Enforcement,<5
+M0074928,516,Real Estate,5-15
+M0074939,517,Complex Litigation Group,>=40
+M0075032,518,Real Estate,<5
+M0075033,518,Real Estate,15-40
+M0075225,519,Real Estate,<5
+M0075364,520,Real Estate,5-15
+M0075496,521,Real Estate,5-15
+M0075497,521,Real Estate,5-15
+M0075501,521,Real Estate,5-15
+M0075502,521,Real Estate,<5
+M0075503,521,Real Estate,5-15
+M0075508,521,Real Estate,<5
+M0075579,522,Energy & Natural Resources,15-40
+M0075935,523,Intellectual Property,<5
+M0076206,524,Real Estate,5-15
+M0076536,525,Real Estate,15-40
+M0076712,526,Real Estate,<5
+M0076725,526,Real Estate,15-40
+M0076873,527,Energy & Natural Resources,15-40
+M0076885,527,Shipping,15-40
+M0077002,528,Complex Litigation Group,5-15
+M0077087,529,Data Security & Privacy,5-15
+M0077270,530,Real Estate,<5
+M0077279,530,Real Estate,5-15
+M0077281,530,Real Estate,15-40
+M0077286,530,Real Estate,5-15
+M0077287,530,Real Estate,5-15
+M0077356,531,Real Estate,>=40
+M0077358,531,Real Estate,15-40
+M0077512,532,Real Estate,<5
+M0077513,532,Real Estate,<5
+M0077515,532,Real Estate,<5
+M0077517,532,Real Estate,<5
+M0077522,532,Real Estate,5-15
+M0077523,532,Real Estate,<5
+M0077528,532,Real Estate,<5
+M0077532,532,Energy & Natural Resources,5-15
+M0077534,532,Real Estate,5-15
+M0077535,532,Real Estate,5-15
+M0077537,532,Real Estate,<5
+M0077538,532,Real Estate,<5
+M0077541,532,Real Estate,<5
+M0077544,532,Real Estate,5-15
+M0077545,532,Real Estate,15-40
+M0077548,532,Real Estate,<5
+M0077550,532,Real Estate,<5
+M0077553,532,Real Estate,5-15
+M0077559,532,Real Estate,15-40
+M0077560,532,Real Estate,<5
+M0077563,532,Summer Asc./Trainees,5-15
+M0077778,533,Finance,5-15
+M0077806,534,Shipping,15-40
+M0077891,535,Shipping,5-15
+M0077892,535,Shipping,<5
+M0077977,536,Entertainment & Media Industry,5-15
+M0077979,536,Entertainment & Media Industry,5-15
+M0077985,536,Entertainment & Media Industry,15-40
+M0078197,537,Real Estate,<5
+M0078348,538,Real Estate,5-15
+M0078349,538,Real Estate,15-40
+M0078351,538,Real Estate,5-15
+M0078393,539,Real Estate,<5
+M0078398,539,Summer Asc./Trainees,5-15
+M0078558,540,Shipping,5-15
+M0078559,540,Shipping,15-40
+M0078628,541,Entertainment & Media Industry,>=40
+M0078978,542,HK Property,5-15
+M0079151,543,Energy & Natural Resources,15-40
+M0080119,544,Shipping,5-15
+M0080162,544,Shipping,<5
+M0080404,545,Shipping,5-15
+M0080629,546,Real Estate,5-15
+M0080905,547,Entertainment & Media Industry,15-40
+M0081115,548,Finance,>=40
+M0081123,548,Labor and Employment,5-15
+M0081245,549,Shipping,5-15
+M0081531,550,Shipping,15-40
+M0081560,550,Shipping,15-40
+M0081625,551,Shipping,5-15
+M0081736,552,Energy & Natural Resources,5-15
+M0081741,552,Energy & Natural Resources,<5
+M0081779,553,Shipping,15-40
+M0081812,554,Shipping,15-40
+M0081916,555,Real Estate,15-40
+M0081918,555,Real Estate,5-15
+M0081921,555,Real Estate,5-15
+M0081922,555,Real Estate,<5
+M0081923,555,Real Estate,<5
+M0081932,555,Real Estate,<5
+M0081934,555,Real Estate,15-40
+M0082132,556,Real Estate,5-15
+M0082134,556,Real Estate,<5
+M0082135,556,Real Estate,<5
+M0082137,556,Real Estate,<5
+M0082139,556,Real Estate,<5
+M0082140,556,Real Estate,5-15
+M0082146,556,Real Estate,5-15
+M0082766,557,Real Estate,<5
+M0082947,558,Shipping,5-15
+M0083704,559,Energy & Natural Resources,5-15
+M0083709,559,Energy & Natural Resources,5-15
+M0083710,559,Energy & Natural Resources,5-15
+M0083792,560,Shipping,5-15
+M0084176,561,Consumer Banking Regulatory & Litigation,5-15
+M0084215,562,Finance,>=40
+M0084255,563,Energy & Natural Resources,15-40
+M0084377,564,Real Estate,<5
+M0084386,564,Real Estate,5-15
+M0084394,564,Real Estate,5-15
+M0084399,564,Real Estate,5-15
+M0084403,564,Real Estate,<5
+M0084405,564,Real Estate,5-15
+M0084502,565,Real Estate,5-15
+M0084503,565,Real Estate,5-15
+M0084654,566,Finance,15-40
+M0084661,566,Finance,<5
+M0084853,567,Finance,5-15
+M0085521,568,Real Estate,<5
+M0085522,568,Real Estate,5-15
+M0085540,568,Real Estate,5-15
+M0085543,568,Real Estate,5-15
+M0085553,568,Real Estate,15-40
+M0085569,568,Real Estate,<5
+M0085573,568,Real Estate,5-15
+M0085578,568,Real Estate,5-15
+M0085579,568,Real Estate,<5
+M0085582,568,Real Estate,15-40
+M0085584,568,Real Estate,<5
+M0085595,568,Real Estate,15-40
+M0085604,568,Real Estate,5-15
+M0085609,568,Real Estate,15-40
+M0085612,568,Real Estate,<5
+M0085614,568,Real Estate,5-15
+M0085618,568,Real Estate,5-15
+M0085622,568,Real Estate,5-15
+M0085632,568,Real Estate,5-15
+M0085638,568,Real Estate,5-15
+M0085658,568,Real Estate,5-15
+M0085659,568,Real Estate,5-15
+M0085667,568,Real Estate,<5
+M0085676,568,Real Estate,5-15
+M0085677,568,Real Estate,<5
+M0085681,568,Real Estate,5-15
+M0085685,568,Real Estate,<5
+M0085686,568,Summer Asc./Trainees,5-15
+M0085694,568,Real Estate,<5
+M0086087,569,Real Estate,5-15
+M0086304,570,Real Estate,5-15
+M0086461,571,Real Estate,15-40
+M0086481,572,Energy & Natural Resources,15-40
+M0086599,573,Entertainment & Media Industry,>=40
+M0086614,574,Real Estate,>=40
+M0086620,574,Real Estate,5-15
+M0086794,575,Energy & Natural Resources,5-15
+M0086971,576,Real Estate,15-40
+M0086983,576,Real Estate,5-15
+M0087175,577,Real Estate,<5
+M0087187,577,Real Estate,<5
+M0087198,577,Real Estate,15-40
+M0087205,577,Real Estate,<5
+M0087206,577,Real Estate,5-15
+M0087208,577,Real Estate,5-15
+M0087215,577,Real Estate,5-15
+M0087217,577,Real Estate,5-15
+M0087432,578,Entertainment & Media Industry,>=40
+M0087440,579,Consumer Banking Regulatory & Litigation,15-40
+M0087478,580,Shipping,15-40
+M0087767,581,Real Estate,>=40
+M0087775,581,Real Estate,>=40
+M0087776,581,Real Estate,5-15
+M0087822,582,Funds and Investment Management,15-40
+M0087828,583,Commercial Disputes EME,>=40
+M0087983,584,Shipping,>=40
+M0088016,585,Real Estate,5-15
+M0088018,585,Real Estate,<5
+M0088296,586,Data Security & Privacy,15-40
+M0088683,587,Real Estate,5-15
+M0088896,588,Entertainment & Media Industry,5-15
+M0088926,588,Intellectual Property,<5
+M0088928,588,Intellectual Property,<5
+M0088952,588,Intellectual Property,5-15
+M0089044,589,Energy & Natural Resources,5-15
+M0089186,590,Energy & Natural Resources,5-15
+M0089238,591,Real Estate,15-40
+M0089265,592,Energy & Natural Resources,5-15
+M0089367,593,Energy & Natural Resources,15-40
+M0089467,594,Shipping,<5
+M0089475,594,Shipping,5-15
+M0089733,595,European & Middle East Corporate,>=40
+M0089932,596,Energy & Natural Resources,15-40
+M0090080,597,Finance,5-15
+M0090272,598,Real Estate,5-15
+M0090470,599,Finance,15-40
+M0090565,600,Funds and Investment Management,5-15
+M0090575,600,Real Estate,<5
+M0090708,601,Real Estate,5-15
+M0090713,601,Real Estate,15-40
+M0090883,602,Energy & Natural Resources,5-15
+M0091293,603,Real Estate,<5
+M0091300,603,Real Estate,5-15
+M0091378,604,Real Estate,5-15
+M0091550,605,Energy & Natural Resources,15-40
+M0091633,606,Energy & Natural Resources,>=40
+M0091926,607,Finance,5-15
+M0091943,607,Finance,15-40
+M0091947,607,Finance,<5
+M0092282,608,Real Estate,15-40
+M0092283,608,Real Estate,<5
+M0092292,608,Real Estate,>=40
+M0092294,608,Real Estate,5-15
+M0092295,608,Real Estate,5-15
+M0092303,608,Real Estate,5-15
+M0092308,608,Real Estate,5-15
+M0092312,608,Real Estate,5-15
+M0092314,608,Real Estate,<5
+M0092405,609,Finance,15-40
+M0092481,610,Shipping,5-15
+M0092723,611,Real Estate,15-40
+M0092726,611,Real Estate,<5
+M0092878,612,Real Estate,5-15
+M0092879,612,Real Estate,5-15
+M0093051,613,Real Estate,15-40
+M0093216,614,Real Estate,15-40
+M0093304,615,Energy & Natural Resources,15-40
+M0093309,615,Energy & Natural Resources,<5
+M0093535,616,Life Sciences Health Industry,5-15
+M0094136,617,Records & E-Discovery,5-15
+M0094374,618,Non-Consumer Financial Services Litigation,5-15
+M0094435,618,Non-Consumer Financial Services Litigation,15-40
+M0094452,618,Non-Consumer Financial Services Litigation,15-40
+M0094455,618,Non-Consumer Financial Services Litigation,<5
+M0094481,618,Non-Consumer Financial Services Litigation,<5
+M0094526,618,Non-Consumer Financial Services Litigation,15-40
+M0094530,618,Non-Consumer Financial Services Litigation,<5
+M0094531,618,Non-Consumer Financial Services Litigation,15-40
+M0094535,618,Non-Consumer Financial Services Litigation,<5
+M0097569,619,Commercial Disputes EME,15-40
+M0097810,620,Shipping,15-40
+M0097851,621,Shipping,<5
+M0097919,622,Shipping,5-15
+M0097930,623,Shipping,5-15
+M0097931,624,Shipping,<5
+M0097941,625,Shipping,5-15
+M0097944,626,Shipping,5-15
+M0097947,627,Shipping,5-15
+M0097948,628,Shipping,5-15
+M0097949,629,Shipping,<5
+M0097952,630,Energy & Natural Resources,5-15
+M0097954,631,Shipping,5-15
+M0097956,632,Shipping,5-15
+M0098042,633,Complex Litigation Group,5-15
+M0098270,634,Finance,>=40
+M0098509,635,US Corporate,>=40
+M0098954,636,State Tax,5-15
+M0098967,636,Labor and Employment,5-15
+M0099116,637,Non-Consumer Financial Services Litigation,<5
+M0099263,638,US Corporate,>=40
+M0099312,639,US Corporate,15-40
+M0099378,640,Restructuring & Insolvency,5-15
+M0099536,641,Non-Consumer Financial Services Litigation,<5
+M0099644,642,Finance,15-40
+M0099735,643,Insurance Recovery,15-40
+M0099774,644,US Corporate,5-15
+M0100317,645,Life Sciences Health Industry,5-15
+M0100392,645,Real Estate,5-15
+M0100393,645,Real Estate,15-40
+M0100483,646,Insurance Recovery,5-15
+M0100671,647,Labor and Employment,5-15
+M0101459,648,Real Estate,15-40
+M0101961,649,Non-Consumer Financial Services Litigation,5-15
+M0101970,649,Non-Consumer Financial Services Litigation,5-15
+M0101975,649,Non-Consumer Financial Services Litigation,5-15
+M0101999,649,Non-Consumer Financial Services Litigation,15-40
+M0102003,649,Non-Consumer Financial Services Litigation,5-15
+M0102016,649,Non-Consumer Financial Services Litigation,15-40
+M0102018,649,Non-Consumer Financial Services Litigation,<5
+M0102021,649,Non-Consumer Financial Services Litigation,5-15
+M0102024,649,Non-Consumer Financial Services Litigation,5-15
+M0102261,650,Intellectual Property,5-15
+M0102429,651,State Tax,15-40
+M0103023,652,Labor and Employment,5-15
+M0103045,653,State Tax,5-15
+M0103046,653,State Tax,5-15
+M0103975,654,Labor and Employment,15-40
+M0103976,654,Labor and Employment,5-15
+M0103977,654,Energy & Natural Resources,15-40
+M0103978,654,Labor and Employment,5-15
+M0104209,655,Real Estate,<5
+M0104802,656,US Corporate,>=40
+M0104803,656,US Corporate,15-40
+M0104805,656,US Corporate,>=40
+M0104833,657,Insurance Recovery,5-15
+M0105404,658,Real Estate,5-15
+M0105952,659,Life Sciences Health Industry,5-15
+M0106006,660,US Corporate,15-40
+M0106219,661,Global Regulatory Enforcement,>=40
+M0106497,662,Energy & Natural Resources,5-15
+M0106868,663,Real Estate,>=40
+M0106891,664,US Corporate,5-15
+M0106925,665,Energy & Natural Resources,5-15
+M0107125,666,Finance,15-40
+M0107169,667,Complex Litigation Group,5-15
+M0107357,668,Entertainment & Media Industry,15-40
+M0107589,669,Insurance Recovery,>=40
+M0107683,670,Non-Consumer Financial Services Litigation,<5
+M0107993,671,Real Estate,5-15
+M0108217,672,Non-Consumer Financial Services Litigation,>=40
+M0108484,673,Global Regulatory Enforcement,5-15
+M0108669,674,Real Estate,5-15
+M0108824,675,Commercial Disputes EME,15-40
+M0109046,676,Global Regulatory Enforcement,15-40
+M0109080,677,Data Security & Privacy,15-40
+M0109157,678,Intellectual Property,15-40
+M0109555,679,Global Regulatory Enforcement,<5
+M0109698,680,US Corporate,5-15
+M0109830,681,Energy & Natural Resources,>=40
